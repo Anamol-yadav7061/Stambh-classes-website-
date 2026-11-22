@@ -1,389 +1,359 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>STAMBH CLASSES – New Area, Goh | Estd-2017</title>
-<meta name="description" content="Stambh Classes, Block Colony Road, New Area, Goh (Bihar) – कक्षा 7 से 12, BSEB और CBSE। 2017 से लगातार।">
-<link rel="icon" href="logo.png">
-<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#16356f;--ink2:#0f2552;--paper:#f6f8fc;--card:#fff;--tx:#1d2433;--mu:#5b6578;--line:#d5deee;--red:#d6403a;--hi:#ffe27a;--grn:#1d8c58}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{color:var(--tx);font:17px/1.7 Hind,system-ui,sans-serif;background:var(--paper) linear-gradient(rgba(37,99,235,.06) 1px,transparent 1px) 0 0/100% 28px}
-h1,h2,h3{font-family:'Tiro Devanagari Hindi',Georgia,serif;font-weight:400;line-height:1.3;color:var(--ink2)}
-a{color:var(--ink)}
-nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:6px 14px;background:#fff;border-bottom:2px solid var(--ink);box-shadow:0 2px 10px rgba(22,53,111,.08)}
-nav img{width:46px;height:46px;border-radius:10px}
-nav b{font-family:'Tiro Devanagari Hindi',serif;font-size:19px;color:var(--ink2);margin-right:auto;white-space:nowrap}
-nav .links{display:flex;gap:16px;overflow-x:auto;white-space:nowrap}
-nav .links a{text-decoration:none;color:var(--tx);font-size:15px;font-weight:500}
-nav .links a:hover{color:var(--red)}
-.hero{display:grid;gap:26px;align-items:center;padding:36px 18px 28px;max-width:1080px;margin:auto}
-@media(min-width:800px){.hero{grid-template-columns:1fr 1.2fr;padding:64px 18px 40px}}
-.hero img{width:min(340px,78%);justify-self:center;border-radius:26px;box-shadow:0 14px 40px rgba(15,37,82,.35)}
-.hero h1{font-size:clamp(32px,5.6vw,54px)}
-.hero h1 mark{background:linear-gradient(transparent 55%,var(--hi) 55%);color:inherit}
-.hero p{color:var(--mu);margin:14px 0 22px;max-width:48ch}
-.btn{display:inline-block;border:2px solid var(--ink);color:var(--ink);padding:8px 18px;border-radius:8px;text-decoration:none;background:#fff;font:600 16px Hind;cursor:pointer;margin:0 8px 8px 0}
-.btn.fill{background:var(--ink);color:#fff}
-.btn.wa{background:var(--grn);border-color:var(--grn);color:#fff}
-.btn:hover{filter:brightness(1.1)}
-.btn.sm{padding:2px 11px;font-size:14px;margin:2px 4px 2px 0}
-section{padding:44px 18px;max-width:1080px;margin:auto}
-section>h2{font-size:clamp(26px,4vw,36px);padding-left:14px;border-left:5px solid var(--red)}
-section>.sub{color:var(--mu);margin:6px 0 22px 19px}
-.band{background:#fff;border-block:1px solid var(--line);max-width:none}
-.band>*{max-width:1044px;margin-inline:auto}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--ink);border-radius:8px;padding:14px 16px}
-.card h3{font-size:20px;margin-bottom:2px}
-.card p,.card small{color:var(--mu)}
-.card.r{border-top-color:var(--red)}
-.facts{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));max-width:1080px;margin:0 auto 10px;padding:0 18px}
-.facts div{background:var(--ink);color:#fff;border-radius:8px;padding:12px 16px}
-.facts b{display:block;font-size:20px}
-.facts small{color:#c8d6f5}
-.quote{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(21px,3.2vw,30px);line-height:1.6;background:#fffdf0 repeating-linear-gradient(transparent 0 36px,#cfe0ff 36px 37px);border:1px solid var(--line);border-left:4px solid var(--red);padding:16px 20px;min-height:130px;border-radius:6px}
-.quote small{display:block;font:15px Hind;color:var(--mu)}
-.notice{border-bottom:1px dashed var(--line);padding:10px 0}
-.new{background:var(--red);color:#fff;font-size:12px;padding:1px 7px;border-radius:10px;margin-left:6px}
-input,select,textarea{width:100%;background:#fff;border:1.5px solid var(--line);color:var(--tx);padding:9px 11px;font:inherit;border-radius:6px;margin-bottom:10px}
-input:focus,select:focus,textarea:focus,.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #7aa2ff;outline-offset:2px}
-label{font-size:15px;color:var(--mu)}
-.two{display:grid;gap:26px;grid-template-columns:1fr}
-@media(min-width:800px){.two{grid-template-columns:1fr 1fr}}
-iframe.map{width:100%;height:320px;border:1px solid var(--line);border-radius:8px}
-.modal{position:fixed;inset:0;background:rgba(10,20,45,.85);z-index:50;display:none;padding:12px}
-.modal.on{display:flex;flex-direction:column}
-.modal .bar{display:flex;gap:10px;justify-content:space-between;align-items:center;padding-bottom:8px;color:#fff}
-.modal iframe{flex:1;background:#fff;border:0;width:100%;border-radius:6px}
-.box{max-width:400px;margin:12vh auto;background:#fff;border-top:5px solid var(--ink);border-radius:8px;padding:22px;width:100%}
-#admin{display:none;background:#eef3ff;border-block:2px solid var(--ink);max-width:none}
-#admin>*{max-width:1044px;margin-inline:auto}
-.adm{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:16px}
-.adm h3{font-size:20px;margin-bottom:10px}
-.row{display:flex;gap:8px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:7px 0;flex-wrap:wrap}
-.row small{color:var(--mu)}
-.fab{position:fixed;right:12px;bottom:12px;display:flex;flex-direction:column;gap:8px;z-index:15}
-.fab a{text-decoration:none;color:#fff;padding:10px 16px;border-radius:30px;font-weight:600;font-size:15px;box-shadow:0 3px 12px rgba(0,0,0,.3);background:var(--grn)}
-.fab a.c{background:var(--ink)}
-details{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:8px}
-summary{cursor:pointer;font-weight:600;color:var(--ink2)}
-details p{color:var(--mu);margin-top:6px}
-.todo label{display:flex;gap:10px;align-items:center;color:var(--tx);font-size:17px;margin-bottom:6px}
-.todo input[type=checkbox]{width:20px;height:20px;margin:0}
-.todo .done span{text-decoration:line-through;color:var(--mu)}
-.warn{background:var(--hi);padding:10px 14px;border-radius:6px;margin-top:20px;color:#3a2f00}
-footer{text-align:center;padding:30px 16px 90px;color:#fff;background:var(--ink2);font-size:15px}
-footer a{color:#c8d6f5}
-#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink2);color:#fff;padding:8px 18px;border-radius:6px;z-index:99;display:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+  <!--
+  HOW TO EDIT
+  1) Replace logo.png in this folder to change the logo.
+  2) Edit siteData below for the address, phone numbers, teachers, timings,
+     notices, fees and other default content.
+  3) Publish index.html and logo.png together. Browser-only admin edits are
+     local to that browser. Export them in Admin, then merge the exported
+     JSON into siteData and republish to make changes visible to everyone.
+  4) To send enquiries to a spreadsheet, create a Google Apps Script web app
+     endpoint and paste its URL into Admin > Settings. The form also opens
+     WhatsApp and keeps a local copy. Static pages cannot securely protect
+     admin content; use a backend or Firebase for real access control.
+  5) PDF access is not enforceable: hiding download and blocking right-click
+     are only basic deterrents. Use public Drive links or export and republish
+     data for all visitors to see materials.
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c62">
+  <title>STAMBH CLASSES | बेहतर समझ, बेहतर भविष्य</title>
+  <meta name="description" content="STAMBH CLASSES, New Area, Goh, Bihar — कक्षा 7 से 12 तक BSEB और CBSE की पढ़ाई, अनुभवी शिक्षक और कॉन्सेप्ट पर आधारित शिक्षण।">
+  <meta property="og:title" content="STAMBH CLASSES — New Area, Goh">
+  <meta property="og:description" content="कक्षा 7–12 | BSEB और CBSE | Estd-2017">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="STAMBH CLASSES — New Area, Goh">
+  <meta name="twitter:description" content="कक्षा 7–12 | BSEB और CBSE | Estd-2017">
+  <meta name="twitter:image" content="logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#172b3b;--muted:#607284;--blue:#123c62;--blue2:#1d5c87;--teal:#087f8c;--saffron:#f1a832;--cream:#fff8e9;--paper:#fff;--line:#e2eaf0;--soft:#f3f8fb;--green:#16744a;--shadow:0 12px 35px #123c6213;--radius:20px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;color:var(--ink);background:#fff;font-family:"Noto Sans Devanagari","DM Sans",system-ui,sans-serif;line-height:1.65}button,input,select,textarea{font:inherit}button,a{touch-action:manipulation}a{color:inherit}img{max-width:100%}.wrap{width:min(1120px,92%);margin:auto}.eyebrow{color:var(--teal);font-size:.82rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase}.section{padding:76px 0}.section.soft{background:var(--soft)}.section-head{max-width:680px;margin-bottom:28px}.section h2{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.2;color:var(--blue);margin:.35rem 0 .7rem}.lead{color:var(--muted);max-width:65ch}.small{font-size:.9rem;color:var(--muted)}.grid{display:grid;gap:18px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 17px;border-radius:12px;border:1px solid transparent;text-decoration:none;font-weight:800;cursor:pointer;transition:transform .18s,background .18s}.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f1a832;outline-offset:3px}.primary{color:white;background:var(--blue)}.primary:hover{background:#0b2f4d}.teal{background:var(--teal);color:#fff}.gold{background:var(--saffron);color:#172b3b}.outline{border-color:#cddbe4;background:#fff;color:var(--blue)}.whatsapp{background:#178b55;color:#fff}.call{background:#e8f4fa;color:var(--blue)}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}.badge{display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;background:#e8f5f4;color:#086b70;font-size:.8rem;font-weight:800}.badge.new{background:#fff0dc;color:#9b5600}.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px;z-index:99}.skip:focus{left:8px}
+    header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;color:var(--blue);line-height:1.15}.brand img{width:48px;height:48px;object-fit:contain;border-radius:50%}.brand small{display:block;color:var(--muted);font-size:.72rem;font-weight:600}.navlinks{display:flex;align-items:center;gap:17px}.navlinks a{text-decoration:none;font-weight:700;font-size:.9rem}.nav-actions{display:flex;align-items:center;gap:8px}.lang{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 10px;font-weight:800;color:var(--blue);cursor:pointer}.menu{display:none;border:0;background:#eff5f8;border-radius:10px;padding:10px;color:var(--blue);font-size:1.15rem}
+    .hero{position:relative;overflow:hidden;padding:44px 0 62px;background:radial-gradient(ellipse at 87% 14%,#dff4f1 0,transparent 36%),linear-gradient(135deg,#f5faff,#fff 60%)}.hero-grid{display:grid;align-items:center;gap:32px}.hero-copy h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.13;color:var(--blue);margin:14px 0}.hero-copy h1 span{color:var(--teal)}.hero-logo{width:min(310px,72vw);margin:0 auto 15px;display:block;filter:drop-shadow(0 14px 14px #123c6224)}.facts{display:flex;flex-wrap:wrap;gap:10px;margin:21px 0}.fact{padding:9px 13px;background:#fff;border:1px solid var(--line);border-radius:12px;font-weight:800;color:var(--blue);font-size:.9rem}.actions{display:flex;flex-wrap:wrap;gap:10px}.hero-note{margin-top:16px;color:var(--muted);font-size:.9rem}.hero-aside{padding:24px;border-radius:24px;background:var(--blue);color:#fff;box-shadow:0 20px 50px #123c6230}.hero-aside h3{margin:0 0 8px;font-size:1.35rem}.hero-aside .small{color:#d5e5ee}.stat-row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #ffffff2b}.stat-row:last-child{border:0}.stat-row strong{color:#ffd27c}
+    .trust{background:var(--cream);border-left:5px solid var(--saffron);padding:18px 20px;border-radius:14px;font-weight:800}.trust p{margin:4px 0}.about-grid,.contact-grid{display:grid;gap:22px}.points{list-style:none;padding:0;margin:18px 0}.points li{margin:10px 0;padding-left:28px;position:relative}.points li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:900}.teacher-card h3,.material-card h3{margin:7px 0;color:var(--blue)}.teacher-icon{width:48px;height:48px;display:grid;place-items:center;background:#e7f4f4;color:var(--teal);border-radius:15px;font-size:1.35rem}.cards-3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.timing{font-size:1.25rem;font-weight:900;color:var(--blue)}.price{font-size:1.5rem;color:var(--teal);font-weight:900}.notice-list{display:grid;gap:12px}.notice-item{padding:17px 18px;border:1px solid var(--line);border-radius:15px;background:#fff}.notice-item h3{margin:6px 0;color:var(--blue)}.notice-item p{margin:4px 0;color:var(--muted)}.filterbar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.filterbar input,.filterbar select,.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid #cbd9e2;border-radius:11px;background:#fff;color:var(--ink)}.filterbar>*{flex:1;min-width:145px}.material-card{display:flex;flex-direction:column;gap:8px}.material-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.quote-box{background:var(--blue);color:#fff;border-radius:22px;padding:24px;min-height:170px}.quote-box blockquote{margin:8px 0 18px;font-size:1.25rem;font-weight:700}.quote-controls{display:flex;gap:9px;flex-wrap:wrap}.tips##-grid{grid-template-columns:repeat(auto-fit,minmax(190px,1fr Plan
+
+I’d make this a bright, mobile-first));margin-top:18px}.tip{border-top:3px solid var(-- study hub: deep blue and teal for focussaffron)}.tip h3{margin:3px 0;color:var(--blue)}.form-grid{display and trust, warm yellow as a small accent that echoes the logo, and clear Hindi-first typography:grid;gap:13px}.field label{display:block;font with a visible English toggle. The page will move from identity and admissions to classes, faculty, study material, motivation, notices, and contact—keeping the most-used actions easy to reach on a phone.
+
+I’ll include-weight:800;margin-bottom:5px}.field textarea{min-height:110px;resize:vertical}.form-message{min-height:24px;color:var(--green);font-weight:700}.map{width:100%;height:330px;border:0;border-radius: a lightweight PDF viewer, bilingual quote corner, enquiry-to-WhatsApp flow, local admin tools, and export/import for publishing changes. Because18px;background:#e7edf1}.faq details{border-bottom:1px solid var(--line);padding:13px 0}.faq summary{font-weight:800;cursor:pointer;color:var(--blue)}.empty{padding:25px;border:1px dashed #b6c7d2;border-radius:14px;color:var(--muted);text-align:center}.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.tools input[type=number]{max-width:120px}.footer{padding:38px 0 90px;background:#102f4b;color:#e8f1f5}.footer h3{color:#fff}.footer a{color:#e8f1f5}.footer-grid{display:grid;gap:24px}.footer-brand{display:flex;align-items:center;gap:12px}.footer-brand img{width:60px;height:60px;object-fit:contain}.footer-links{display:flex;flex-wrap:wrap;gap:12px 20px}.footer a:hover{color:#ffd27c}.mobilebar{display:none}.float-actions{position:fixed;right:16px;bottom:18px;z-index:25;display:grid;gap:9px}.float-actions a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:1.25rem;box-shadow:0 5px 16px #0002}
+    dialog{border:0;border-radius:20px;padding:0;width:min(760px,94vw);max-height:90vh;box-shadow:0 25px 90px #071a2b66;color:var(--ink)}dialog::backdrop{background:#071a2b99;backdrop-filter:blur(3px)}.modal-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:1}.modal-head h2{font-size:1.2rem;margin:0;color:var(--blue)}.modal-body{padding:20px;overflow:auto;max-height:calc(90vh - 65px)}.close{border:0;background:#eff4f7;border-radius:10px;padding:8px 12px;cursor:pointer}.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.admin-block{padding:16px;border:1px solid var(--line);border-radius:14px;margin:12px 0}.admin-block h3{margin:0 0 10px;color:var(--blue)}.admin-list{display:grid;gap:8px}.admin-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px;background:var(--soft);border-radius:10px}.admin-row span{overflow-wrap:anywhere}.danger{color:#a12929}.hidden{display:none!important}.viewer-frame{width:100%;height:min(68vh,750px);border:0;background:#eef2f4}.pill{display:inline-block;background:#edf3f7;border-radius:99px;padding:3px 9px;font-size:.8rem}
+    @media(min-width:760px){.hero-grid{grid-template-columns:1.2fr .8fr}.hero-logo{width:min(340px,100%)}.about-grid,.contact-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1.3fr 1fr 1fr}.form-grid.two{grid-template-columns:1fr 1fr}}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;left:4%;right:4%;top:68px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{padding:7px}.menu{display:block}.nav-actions .btn{display:none}.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:24;background:#fff;border-top:1px solid var(--line);padding:8px max(10px,env(safe-area-inset-left));gap:8px}.mobilebar .btn{flex:1;min-height:44px}.float-actions{bottom:68px}.footer{padding-bottom:90px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"EducationalOrganization","name":"STAMBH CLASSES","foundingDate":"2017","telephone":["+919210211249","+918809458111","+919693768226"],"address":{"@type":"PostalAddress","streetAddress":"Block Colony Road, New Area, Goh","addressLocality":"Goh","addressRegion":"Bihar","postalCode":"824203","addressCountry":"IN"},"openingHours":"Mo-Sa 07:00-11:00","url":"https://maps.app.goo.gl/UY3ZFR7qcu8yGdxE6"}
+  </script>
 </head>
 <body>
-
-<nav>
-  <img src="logo.png" alt="Stambh Classes लोगो">
-  <b>STAMBH CLASSES</b>
-  <div class="links">
-    <a href="#batch">बैच</a><a href="#faculty">शिक्षक</a><a href="#notes">नोट्स</a><a href="#motivation">प्रेरणा</a><a href="#notices">सूचनाएँ</a><a href="#contact">संपर्क</a>
+<a class="skip" href="#main" data-i18n="skip">मुख्य सामग्री पर जाएँ</a>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><img src="logo.png" alt="STAMBH CLASSES लोगो"><span>STAMBH CLASSES<small>Estd-2017 · New Area, Goh</small></span></a>
+  <nav class="navlinks" id="navlinks" aria-label="मुख्य नेविगेशन">
+    <a href="#about" data-i18n="navAbout">हमारे बारे में</a><a href="#classes" data-i18n="navClasses">कक्षाएँ</a><a href="#faculty" data-i18n="navFaculty">शिक्षक</a><a href="#materials" data-i18n="navMaterials">अध्ययन सामग्री</a><a href="#motivation" data-i18n="navMotivation">प्रेरणा</a><a href="#contact" data-i18n="navContact">संपर्क</a>
+  </nav>
+  <div class="nav-actions"><button class="lang" id="langBtn" type="button" aria-label="Switch language">English</button><button class="btn outline" type="button" data-admin-open data-i18n="teacherLogin">शिक्षक लॉगिन</button><button class="menu" id="menuBtn" aria-label="मेन्यू खोलें" aria-expanded="false">☰</button></div>
+</div></header>
+<main id="main">
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div class="hero-copy"><img class="hero-logo" src="logo.png" alt="STAMBH CLASSES — New Area, Goh, Estd-2017">
+    <span class="eyebrow" data-i18n="heroEyebrow">2017 से शिक्षा और मार्गदर्शन</span>
+    <h1 data-i18n="heroTitle">रटें नहीं—<span>समझें, आगे बढ़ें।</span></h1>
+    <p class="lead" data-i18n="heroText">कक्षा 7 से 12 तक BSEB और CBSE के विद्यार्थियों के लिए कॉन्सेप्ट पर आधारित पढ़ाई और निरंतर मार्गदर्शन।</p>
+    <div class="facts"><span class="fact" data-i18n="factClasses">कक्षा 7–12</span><span class="fact">B.S.E.B · C.B.S.E.</span><span class="fact" data-i18n="factBatch">नया बैच: 09/03/2026</span></div>
+    <div class="actions"><a class="btn primary" href="tel:+919210211249" data-i18n="callNow">📞 अभी कॉल करें</a><a class="btn whatsapp" data-wa href="#" data-i18n="whatsappUs">WhatsApp पर पूछें</a><a class="btn gold" href="#enquiry" data-i18n="enquire">प्रवेश की जानकारी</a></div>
+    <p class="hero-note" data-i18n="heroAddress">Block Colony Road, New Area, Goh, Bihar 824203</p>
   </div>
-</nav>
+  <aside class="hero-aside"><span class="badge" data-i18n="estd">Estd-2017</span><h3 data-i18n="heroAsideTitle">हर कॉन्सेप्ट की मजबूत नींव</h3><p class="small" data-i18n="heroAsideText">पढ़ाई में नियमितता, सवाल पूछने की आज़ादी और बोर्ड परीक्षा के लिए सही तैयारी।</p>
+    <div class="stat-row"><span data-i18n="classesLabel">कक्षाएँ</span><strong>7–12</strong></div><div class="stat-row"><span data-i18n="boardsLabel">बोर्ड</span><strong>BSEB · CBSE</strong></div><div class="stat-row"><span data-i18n="newBatchLabel">नया बैच शुरू</span><strong>09/03/2026</strong></div></aside>
+</div></section>
 
-<header class="hero">
-  <img src="logo.png" alt="Stambh Classes, New Area, Goh – Estd 2017">
-  <div>
-    <h1>पढ़ाई की <mark>मज़बूत नींव</mark>, 2017 से लगातार।</h1>
-    <p>कक्षा 7 से 12 तक, बिहार बोर्ड (BSEB) और CBSE। यहाँ रटना नहीं सिखाते, विषय की गहरी समझ (कॉन्सेप्ट क्लियर) पर काम करते हैं।</p>
-    <a class="btn fill" href="#contact">अभी संपर्क करें</a>
-    <a class="btn wa" id="heroWa" target="_blank" rel="noopener" href="https://wa.me/919210211249">WhatsApp पर पूछें</a>
-  </div>
-</header>
+<section class="section" id="about"><div class="wrap about-grid"><div><div class="section-head"><span class="eyebrow" data-i18n="aboutEyebrow">हमारी सोच</span><h2 data-i18n="aboutTitle">मजबूत समझ से बेहतर भविष्य</h2><p class="lead" data-i18n="aboutText">2017 से STAMBH CLASSES विद्यार्थियों को बेहतर भविष्य के लिए तैयार कर रहा है। हमारा ध्यान रटने पर नहीं, बल्कि विषयों को गहराई से समझने और अपने ज्ञान का उपयोग करने पर है।</p></div><ul class="points"><li data-i18n="point1">बुनियादी कॉन्सेप्ट से लेकर बोर्ड-स्तर के प्रश्नों तक</li><li data-i18n="point2">Bihar Board और CBSE के पाठ्यक्रम के अनुरूप मार्गदर्शन</li><li data-i18n="point3">सवाल, अभ्यास और नियमित पुनरावृत्ति को प्राथमिकता</li></ul></div>
+  <div class="card"><span class="eyebrow" data-i18n="directorLabel">निदेशक</span><h2 style="margin-top:5px">Dinkar Sir</h2><p class="lead" data-i18n="directorText">विद्यार्थियों और अभिभावकों के लिए सीधे मार्गदर्शन और प्रवेश संबंधी जानकारी।</p><a class="btn call" href="tel:+919210211249" data-i18n="callDirector">📞 Dinkar Sir को कॉल करें</a></div>
+</div><div class="wrap" style="margin-top:24px"><div class="trust"><p data-i18n="trustEn">There is no other branch under the name STAMBH CLASSES. Only the New Area, Goh centre is ours.</p><p lang="hi" data-i18n="trustHi">STAMBH CLASSES के नाम से कोई दूसरी शाखा नहीं है। केवल New Area, Goh centre हमारा है।</p></div></div></section>
 
-<div class="facts">
-  <div><b>कक्षा 7 से 12</b><small>BSEB और CBSE</small></div>
-  <div><b>नया बैच शुरू</b><small>09/03/2026 से</small></div>
-  <div><b>स्थापना 2017</b><small>Block Colony Road, New Area, Goh</small></div>
-</div>
+<section class="section soft" id="classes"><div class="wrap"><div class="section-head"><span class="eyebrow" data-i18n="studyEyebrow">पढ़ाई की जानकारी</span><h2 data-i18n="studyTitle">कक्षाएँ, बैच और विषय</h2><p class="lead" data-i18n="studyText">समय और उपलब्ध सीटों की पुष्टि के लिए संस्थान से संपर्क करें।</p></div>
+<div class="grid cards-3"><article class="card"><span class="badge">BSEB · CBSE</span><h3 data-i18n="classCardTitle">कक्षा 7 से 12</h3><p class="small" data-i18n="classCardText">स्कूल विषयों और बोर्ड परीक्षा की तैयारी के लिए मार्गदर्शन।</p></article><article class="card"><span class="eyebrow" data-i18n="batchOne">पहला बैच</span><div class="timing">07:00 AM – 11:00 AM</div><p class="small" data-i18n="confirmTime">समय की पुष्टि के लिए कॉल करें।</p></article><article class="card"><span class="eyebrow" data-i18n="batchTwo">दूसरा बैच</span><div class="timing">10:00 AM – <span id="batchEnd">समय की पुष्टि करें</span></div><p class="small" data-i18n="batchTwoText">समाप्ति का समय संस्थान से पूछें।</p></article></div>
+<div class="grid cards-3" style="margin-top:18px"><article class="card"><span class="eyebrow" data-i18n="subjectsLabel">विषय</span><h3>Mathematics</h3><p class="small">Sanjeev Sir</p></article><article class="card"><span class="eyebrow" data-i18n="subjectsLabel">विषय</span><h3>Biology / Physics</h3><p class="small">Raushan Sir</p></article><article class="card"><span class="eyebrow" data-i18n="subjectsLabel">विषय</span><h3>Chemistry</h3><p class="small">Amit Sir</p></article></div>
+<div class="card" style="margin-top:18px"><span class="eyebrow" data-i18n="feesLabel">फीस</span><p class="price" id="feeText">फीस की जानकारी के लिए संपर्क करें</p><p class="small" data-i18n="feeNote">कक्षा और पाठ्यक्रम के अनुसार फीस की पुष्टि संस्थान से करें।</p></div>
+</div></section>
 
-<section id="notices">
-  <h2>सूचना पट्ट</h2>
-  <p class="sub">कोचिंग की ताज़ा सूचनाएँ यहाँ मिलेंगी।</p>
-  <div id="noticeList"></div>
-  <p class="warn"><b>ध्यान दें:</b> STAMBH CLASSES नाम से हमारी कोई दूसरी ब्रांच नहीं है। सिर्फ़ New Area, Goh वाली शाखा ही हमारी है।</p>
-</section>
+<section class="section" id="faculty"><div class="wrap"><div class="section-head"><span class="eyebrow" data-i18n="facultyEyebrow">हमारे शिक्षक</span><h2 data-i18n="facultyTitle">अनुभव, ध्यान और मार्गदर्शन</h2></div><div class="grid cards-3">
+<article class="card teacher-card"><div class="teacher-icon" aria-hidden="true">∑</div><h3>Sanjeev Sir</h3><p class="small">Mathematics</p></article><article class="card teacher-card"><div class="teacher-icon" aria-hidden="true">⚛</div><h3>Raushan Sir</h3><p class="small">Biology / Physics</p></article><article class="card teacher-card"><div class="teacher-icon" aria-hidden="true">⚗</div><h3>Amit Sir</h3><p class="small">Chemistry</p></article></div></div></section>
 
-<section id="batch" class="band">
-  <div>
-    <h2>बैच और समय</h2>
-    <p class="sub">कक्षा 7वीं से 12वीं, बिहार बोर्ड और सीबीएसई।</p>
-    <div class="grid">
-      <div class="card r"><h3>पहला बैच</h3><p>सुबह 7:00 से 11:00 बजे तक</p></div>
-      <div class="card r"><h3>दूसरा बैच</h3><p>सुबह 10:00 बजे से</p></div>
-      <div class="card"><h3>कौन-कौन सी कक्षा</h3><p>7, 8, 9, 10, 11 और 12</p></div>
-      <div class="card"><h3>नया बैच</h3><p>09/03/2026 से शुरू हो चुका है। जगह सीमित है।</p></div>
-    </div>
-  </div>
-</section>
+<section class="section soft" id="materials"><div class="wrap"><div class="section-head"><span class="eyebrow" data-i18n="materialsEyebrow">नोट्स और PDFs</span><h2 data-i18n="materialsTitle">अध्ययन सामग्री</h2><p class="lead" data-i18n="materialsText">कक्षा, विषय और सामग्री के प्रकार से खोजें। अभी सामग्री जोड़ने के लिए शिक्षक लॉगिन का उपयोग करें।</p></div>
+<div class="filterbar"><input id="matSearch" type="search" data-i18n-placeholder="searchMaterials" placeholder="सामग्री खोजें"><select id="matClass" aria-label="कक्षा फ़िल्टर"><option value="" data-i18n="allClasses">सभी कक्षाएँ</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select><select id="matSubject" aria-label="विषय फ़िल्टर"><option value="" data-i18n="allSubjects">सभी विषय</option><option>Mathematics</option><option>Biology</option><option>Physics</option><option>Chemistry</option></select><select id="matType" aria-label="सामग्री प्रकार फ़िल्टर"><option value="" data-i18n="allTypes">सभी प्रकार</option><option>Notes</option><option>Previous Year Papers</option><option>Worksheets</option><option>Syllabus</option></select></div>
+<div class="grid cards-3" id="materialsList"></div></div></section>
 
-<section id="faculty">
-  <h2>हमारे शिक्षक</h2>
-  <p class="sub">हर विषय के लिए अलग अनुभवी शिक्षक।</p>
-  <div class="grid">
-    <div class="card"><h3>संजीव सर</h3><p>गणित (Math)</p></div>
-    <div class="card"><h3>रौशन सर</h3><p>जीव विज्ञान और भौतिकी (Bio/Phy)</p></div>
-    <div class="card"><h3>अमित सर</h3><p>रसायन विज्ञान (Chem)</p></div>
-    <div class="card"><h3>दिनकर सर</h3><p>संचालक, Stambh Classes</p></div>
-  </div>
-</section>
+<section class="section" id="motivation"><div class="wrap"><div class="section-head"><span class="eyebrow" data-i18n="motivationEyebrow">आज का प्रोत्साहन</span><h2 data-i18n="motivationTitle">छोटे कदम, बड़ी प्रगति</h2><p class="lead" data-i18n="motivationText">एक विचार चुनें, उसे आज की पढ़ाई में आज़माएँ।</p></div>
+<div class="quote-box"><span class="badge" data-i18n="quoteOfDay">आज का विचार</span><blockquote id="quoteText"></blockquote><div class="quote-controls"><button class="btn gold" id="nextQuote" data-i18n="nextQuote">अगला विचार</button><button class="btn outline" id="shareQuote" data-i18n="shareQuote">विचार साझा करें</button></div></div>
+<div class="grid tips-grid"><article class="card tip"><h3 data-i18n="tip1Title">समझकर पढ़ें</h3><p class="small" data-i18n="tip1">हर टॉपिक के बाद किताब बंद करके उसे अपने शब्दों में समझाएँ।</p></article><article class="card tip"><h3 data-i18n="tip2Title">समय बाँटें</h3><p class="small" data-i18n="tip2">25 मिनट ध्यान से पढ़ें, फिर छोटा ब्रेक लें। कठिन विषय को ताज़ा समय में रखें।</p></article><article class="card tip"><h3 data-i18n="tip3Title">परीक्षा तनाव</h3><p class="small" data-i18n="tip3">धीमी साँस लें, प्रश्न को हिस्सों में बाँटें और एक समय में एक कदम करें।</p></article><article class="card tip"><h3 data-i18n="tip4Title">परीक्षा में</h3><p class="small" data-i18n="tip4">निर्देश ध्यान से पढ़ें, समय देखें, उत्तर जाँचें और अंतिम समय में नया तनाव न लें।</p></article></div>
+<div class="card" style="margin-top:18px"><h3 data-i18n="goalTitle">आज का अध्ययन लक्ष्य</h3><p class="small" data-i18n="goalText">काम पूरा होने पर टिक करें। आपकी प्रगति इसी डिवाइस पर सेव होगी।</p><div id="goals"></div><p id="streakText" class="small"></p></div>
+</div></section>
 
-<section id="about" class="band">
-  <div>
-    <h2>हम कैसे पढ़ाते हैं</h2>
-    <p class="sub">2017 से लगातार विद्यार्थियों को बेहतर भविष्य के लिए तैयार कर रहे हैं।</p>
-    <div class="grid">
-      <div class="card"><h3>कॉन्सेप्ट क्लियर</h3><p>बोर्ड परीक्षा के हर विषय की गहरी समझ, ताकि रटना न पड़े।</p></div>
-      <div class="card"><h3>नियमित टेस्ट</h3><p>साप्ताहिक अभ्यास और प्रश्नपत्र, ताकि कमज़ोरी जल्दी पकड़ में आए।</p></div>
-      <div class="card"><h3>डाउट क्लास</h3><p>कोई सवाल अटका हो तो शिक्षक से सीधे पूछो।</p></div>
-    </div>
-  </div>
-</section>
+<section class="section soft" id="notices"><div class="wrap"><div class="section-head"><span class="eyebrow" data-i18n="noticeEyebrow">ताज़ा जानकारी</span><h2 data-i18n="noticeTitle">सूचना-पट</h2></div><div class="notice-list" id="noticeList"></div></div></section>
 
-<section id="notes">
-  <h2>नोट्स और PDF</h2>
-  <p class="sub">PDF को यहीं खोलकर पढ़ें। जहाँ अनुमति है, वहाँ डाउनलोड भी कर सकते हैं।</p>
-  <div class="two" style="gap:10px;margin-bottom:6px">
-    <input id="q" placeholder="शीर्षक या विषय खोजें" oninput="renderPdfs()">
-    <select id="fc" onchange="renderPdfs()"><option value="">सभी कक्षाएँ</option></select>
-  </div>
-  <div id="pdfList"></div>
-</section>
+<section class="section" id="extras"><div class="wrap"><div class="section-head"><span class="eyebrow" data-i18n="studentTools">विद्यार्थी टूलकिट</span><h2 data-i18n="toolsTitle">पढ़ाई को थोड़ा आसान बनाएँ</h2></div><div class="tools">
+<div class="card"><h3 data-i18n="countdownTitle">परीक्षा तक</h3><p class="small" data-i18n="countdownText">अपनी परीक्षा की तारीख चुनें।</p><input type="date" id="examDate" aria-label="परीक्षा की तारीख"><p id="countdownResult" class="timing"></p></div>
+<div class="card"><h3 data-i18n="calcTitle">प्रतिशत कैलकुलेटर</h3><p class="small" data-i18n="calcText">प्राप्त अंक और कुल अंक भरें।</p><input type="number" id="marksGot" min="0" placeholder="प्राप्त अंक"><input type="number" id="marksTotal" min="1" placeholder="कुल अंक"><button class="btn primary" id="calcBtn" style="margin-top:10px" data-i18n="calculate">गणना करें</button><p id="calcResult" aria-live="polite"></p></div>
+</div></div></section>
 
-<section id="motivation" class="band">
-  <div>
-    <h2>प्रेरणा कोना</h2>
-    <p class="sub">पढ़ाई में मन न लगे, तो एक विचार पढ़ो और फिर से शुरू करो।</p>
-    <div class="quote" id="qt"></div>
-    <p style="margin:14px 0 26px"><button class="btn" onclick="nextQuote()">अगला विचार</button></p>
-    <div class="two">
-      <div>
-        <h3 style="font-size:24px;margin-bottom:10px">पढ़ाई के आसान नियम</h3>
-        <details open><summary>रोज़ की योजना</summary><p>सुबह सबसे कठिन विषय पढ़ो। हर 45 मिनट बाद 5 मिनट का ब्रेक लो।</p></details>
-        <details><summary>रिवीज़न कैसे करें</summary><p>जो आज पढ़ा, कल सुबह दोबारा देखो। फिर हफ़्ते के अंत में एक बार।</p></details>
-        <details><summary>परीक्षा से पहले</summary><p>पूरी नींद लो, पुराने पेपर हल करो और आख़िरी रात नया चैप्टर शुरू मत करो।</p></details>
-        <details><summary>तनाव कम करना</summary><p>गहरी साँस लो, थोड़ा टहलो और अपनी तुलना दूसरों से नहीं, कल के खुद से करो।</p></details>
-      </div>
-      <div class="todo">
-        <h3 style="font-size:24px;margin-bottom:10px">आज का पढ़ाई लक्ष्य</h3>
-        <div id="todoList"></div>
-        <input id="todoIn" placeholder="जैसे: गणित का अध्याय 3 पढ़ना" onkeydown="if(event.key==='Enter')addTodo()">
-        <button class="btn sm" onclick="addTodo()">जोड़ें</button><button class="btn sm" onclick="clearDone()">पूरे हुए हटाएँ</button>
-        <p style="color:var(--mu);font-size:14px">यह सूची सिर्फ़ तुम्हारे फ़ोन में सेव रहती है।</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section soft" id="community"><div class="wrap"><div class="section-head"><span class="eyebrow" data-i18n="communityEyebrow">परिवार और सफलता</span><h2 data-i18n="communityTitle">विद्यार्थियों की प्रगति</h2><p class="lead" data-i18n="communityText">परिणाम, टॉपर्स, अनुभव और गतिविधियों की जानकारी संस्थान से सत्यापित करें।</p></div>
+<div class="grid cards-3"><article class="card"><span class="badge" data-i18n="resultsLabel">परिणाम</span><h3 data-i18n="resultsTitle">मेहनत का सम्मान</h3><p class="small" data-i18n="resultsText">नए परिणाम और उपलब्धियाँ जल्द यहाँ साझा की जाएँगी।</p></article><article class="card"><span class="badge" data-i18n="testimonialsLabel">अनुभव</span><h3 data-i18n="testimonialPlaceholder">विद्यार्थी और अभिभावक अनुभव</h3><p class="small" data-i18n="placeholderText">प्रकाशित करने से पहले नाम और अनुमति की पुष्टि करें।</p></article><article class="card"><span class="badge" data-i18n="galleryLabel">गैलरी</span><h3 data-i18n="galleryTitle">कक्षा की झलक</h3><p class="small" data-i18n="galleryText">वास्तविक कक्षा की तस्वीरें बाद में जोड़ी जा सकती हैं।</p></article></div>
+</div></section>
 
-<section id="faq">
-  <h2>अक्सर पूछे जाने वाले सवाल</h2>
-  <p class="sub" style="margin-bottom:14px"></p>
-  <details><summary>एडमिशन कैसे लें?</summary><p>नीचे दिए नंबरों पर कॉल या WhatsApp करो, या कोचिंग आकर मिलो। पता: Block Colony Road, New Area, Goh।</p></details>
-  <details><summary>कौन-सी कक्षाएँ चलती हैं?</summary><p>कक्षा 7 से 12, बिहार बोर्ड (BSEB) और CBSE दोनों।</p></details>
-  <details><summary>बैच का समय क्या है?</summary><p>पहला बैच सुबह 7:00 से 11:00 बजे तक। दूसरा बैच सुबह 10:00 बजे से।</p></details>
-</section>
+<section class="section" id="faq"><div class="wrap"><div class="section-head"><span class="eyebrow">FAQ</span><h2 data-i18n="faqTitle">अक्सर पूछे जाने वाले सवाल</h2></div><div class="faq">
+<details><summary data-i18n="faqQ1">कौन-कौन सी कक्षाओं के लिए पढ़ाई है?</summary><p data-i18n="faqA1">कक्षा 7 से 12 तक, BSEB और CBSE विद्यार्थियों के लिए।</p></details>
+<details><summary data-i18n="faqQ2">बैच का समय क्या है?</summary><p data-i18n="faqA2">पहला बैच 07:00 AM–11:00 AM है। दूसरा 10:00 AM से शुरू होता है; समाप्ति का समय पूछने के लिए कॉल करें।</p></details>
+<details><summary data-i18n="faqQ3">फीस की जानकारी कैसे मिलेगी?</summary><p data-i18n="faqA3">कक्षा और पाठ्यक्रम के अनुसार फीस की जानकारी के लिए संपर्क करें।</p></details>
+<details><summary data-i18n="faqQ4">क्या दूसरी शाखा भी है?</summary><p data-i18n="faqA4">नहीं। केवल New Area, Goh centre STAMBH CLASSES का है।</p></details>
+</div></div></section>
 
-<section id="contact" class="band">
-  <div>
-    <h2>संपर्क और लोकेशन</h2>
-    <p class="sub">Stambh Classes, Block Colony Road, New Area, Goh, Bihar 824203</p>
-    <div class="two">
-      <div>
-        <div id="contacts"></div>
-        <iframe class="map" loading="lazy" title="Stambh Classes लोकेशन" src="https://www.google.com/maps?q=Block+Colony+Road+New+Area+Goh+Bihar+824203&output=embed"></iframe>
-        <p style="margin-top:12px"><a class="btn fill" target="_blank" rel="noopener" href="https://maps.app.goo.gl/UY3ZFR7qcu8yGdxE6">Google Maps में रास्ता देखें</a></p>
-        <p id="info" style="color:var(--mu)"></p>
-      </div>
-      <form onsubmit="sendEnq(event)">
-        <h3 style="font-size:22px;margin-bottom:8px">हमसे पूछें</h3>
-        <label>नाम</label><input id="en" required>
-        <label>फ़ोन नंबर</label><input id="ep" type="tel" required pattern="[0-9+ ]{10,14}">
-        <label>कक्षा</label><input id="ec" placeholder="जैसे: कक्षा 10">
-        <label>संदेश</label><textarea id="em" rows="3"></textarea>
-        <button class="btn fill">पूछताछ भेजें</button>
-      </form>
-    </div>
-  </div>
-</section>
+<section class="section soft" id="contact"><div class="wrap contact-grid"><div><div class="section-head"><span class="eyebrow" data-i18n="contactEyebrow">हमसे बात करें</span><h2 data-i18n="contactTitle">संपर्क और स्थान</h2><p class="lead">Block Colony Road, New Area, Goh, Bihar 824203, India</p></div>
+<div class="card"><h3 data-i18n="phoneTitle">फोन और WhatsApp</h3><div id="contactsList"></div><p><a class="btn outline" href="https://maps.app.goo.gl/UY3ZFR7qcu8yGdxE6" target="_blank" rel="noopener" data-i18n="directions">📍 रास्ता देखें</a></p></div>
+<div style="margin-top:16px"><iframe class="map" title="STAMBH CLASSES के पास Goh का नक्शा" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Block%20Colony%20Road%2C%20New%20Area%2C%20Goh%2C%20Bihar%20824203&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+<p><a href="https://maps.app.goo.gl/UY3ZFR7qcu8yGdxE6" target="_blank" rel="noopener" data-i18n="openMap">Google Maps में खोलें</a></p></div></div>
+<div class="card" id="enquiry"><span class="eyebrow" data-i18n="enquiryEyebrow">बिना झिझक पूछें</span><h2 data-i18n="enquiryTitle">प्रवेश संबंधी पूछताछ</h2><p class="small" data-i18n="formNote">भेजने पर WhatsApp खुलेगा और इस डिवाइस पर एक प्रति सेव होगी।</p>
+<form id="enquiryForm" novalidate><div class="form-grid two"><div class="field"><label for="studentName" data-i18n="nameLabel">नाम</label><input id="studentName" name="name" required maxlength="70" autocomplete="name" data-i18n-placeholder="namePlaceholder" placeholder="आपका नाम"></div><div class="field"><label for="studentPhone" data-i18n="phoneLabel">फोन नंबर</label><input id="studentPhone" name="phone" type="tel" inputmode="tel" required maxlength="16" data-i18n-placeholder="phonePlaceholder" placeholder="10 अंकों का नंबर"></div><div class="field"><label for="studentClass" data-i18n="classLabel">कक्षा</label><select id="studentClass" name="class" required><option value="" data-i18n="selectClass">कक्षा चुनें</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></div><div class="field"><label for="studentMessage" data-i18n="messageLabel">संदेश</label><textarea id="studentMessage" name="message" maxlength="500" data-i18n-placeholder="messagePlaceholder" placeholder="आप क्या जानना चाहते हैं?"></textarea></div></div><button class="btn primary" type="submit" data-i18n="sendEnquiry">WhatsApp से पूछताछ भेजें</button><p id="formMessage" class="form-message" role="status" aria-live="polite"></p></form></div>
+</div></section>
+</main>
 
-<!-- ADMIN PANEL -->
-<section id="admin">
-  <h2>शिक्षक पैनल</h2>
-  <p class="sub" id="warn"></p>
-  <p><button class="btn" onclick="logout()">लॉगआउट</button></p>
+<footer class="footer"><div class="wrap footer-grid"><div><div class="footer-brand"><img src="logo.png" alt="STAMBH CLASSES लोगो"><div><strong>STAMBH CLASSES</strong><br><span class="small" style="color:#c4d6e0">Estd-2017 · New Area, Goh</span></div></div><p data-i18n="footerLine">समझ के साथ पढ़ें। आत्मविश्वास के साथ आगे बढ़ें।</p></div><div><h3 data-i18n="quickLinks">त्वरित लिंक</h3><div class="footer-links"><a href="#about" data-i18n="navAbout">हमारे बारे में</a><a href="#materials" data-i18n="navMaterials">अध्ययन सामग्री</a><a href="#notices" data-i18n="noticeTitle">सूचना-पट</a><a href="#contact" data-i18n="navContact">संपर्क</a><a href="#faq">FAQ</a></div></div><div><h3 data-i18n="addressLabel">पता</h3><p>Block Colony Road, New Area,<br>Goh, Bihar 824203, India</p><a href="https://maps.app.goo.gl/UY3ZFR7qcu8yGdxE6" target="_blank" rel="noopener" data-i18n="directions">रास्ता देखें</a><p><a href="#" data-admin-open data-i18n="teacherLogin">शिक्षक लॉगिन</a></p></div></div><div class="wrap small" style="margin-top:24px;color:#c4d6e0">© <span id="year"></span> STAMBH CLASSES</div></footer>
+<div class="float-actions" aria-label="त्वरित संपर्क"><a class="whatsapp" data-wa href="#" aria-label="WhatsApp पर संपर्क करें">☏</a><a class="call" href="tel:+919210211249" aria-label="Dinkar Sir को कॉल करें">☎</a></div>
+<div class="mobilebar"><a class="btn call" href="tel:+919210211249" data-i18n="callNow">कॉल करें</a><a class="btn whatsapp" data-wa href="#" data-i18n="whatsappUs">WhatsApp</a><a class="btn gold" href="#enquiry" data-i18n="enquire">पूछताछ</a></div>
 
-  <div class="adm"><h3>PDF अपलोड करें</h3>
-    <input id="pt" placeholder="PDF का शीर्षक"><input id="pc" placeholder="कक्षा (जैसे 10)"><input id="ps" placeholder="विषय">
-    <input id="pf" type="file" accept="application/pdf">
-    <label><input id="pa" type="checkbox" checked style="width:auto"> डाउनलोड की अनुमति दें</label><br><br>
-    <button class="btn fill" onclick="addPdf()">PDF अपलोड करें</button>
-    <div id="pdfAdm" style="margin-top:12px"></div>
-  </div>
-
-  <div class="adm"><h3>संदेश / सूचना भेजें</h3>
-    <input id="nt" placeholder="शीर्षक"><textarea id="nm" rows="3" placeholder="संदेश"></textarea>
-    <button class="btn fill" onclick="addNotice()">सूचना प्रकाशित करें</button>
-    <div id="noticeAdm" style="margin-top:12px"></div>
-  </div>
-
-  <div class="adm"><h3>प्रेरणादायक विचार जोड़ें</h3>
-    <input id="qn" placeholder="विचार"><input id="qa" placeholder="किसका कथन (वैकल्पिक)">
-    <button class="btn fill" onclick="addQuote()">विचार जोड़ें</button>
-  </div>
-
-  <div class="adm"><h3>पूछताछ (Enquiries)</h3><div id="enqAdm"></div>
-    <button class="btn sm" onclick="exportEnq()">CSV डाउनलोड</button>
-  </div>
-
-  <div class="adm"><h3>पता और समय</h3>
-    <input id="sa" placeholder="पूरा पता"><input id="st" placeholder="समय (वैकल्पिक)">
-    <button class="btn fill" onclick="saveSettings()">सहेजें</button>
-  </div>
-
-  <div class="adm"><h3>यूज़रनेम और पासवर्ड बदलें</h3>
-    <input id="cu" placeholder="नया यूज़रनेम"><input id="cp" type="password" placeholder="वर्तमान पासवर्ड"><input id="np" type="password" placeholder="नया पासवर्ड (कम से कम 6 अक्षर)">
-    <button class="btn fill" onclick="changeCreds()">बदलें</button>
-  </div>
-</section>
-
-<footer>
-  <p>© Stambh Classes, Block Colony Road, New Area, Goh | Estd-2017</p>
-  <p><a href="#" onclick="openLogin();return false">शिक्षक लॉगिन</a></p>
-</footer>
-
-<div class="fab"><a id="waBtn" target="_blank" rel="noopener" href="https://wa.me/919210211249">WhatsApp</a><a class="c" id="callBtn" href="tel:+919210211249">कॉल करें</a></div>
-
-<div class="modal" id="loginM"><form class="box" onsubmit="doLogin(event)">
-  <h3 style="font-size:26px;margin-bottom:12px">शिक्षक लॉगिन</h3>
-  <label>यूज़रनेम</label><input id="lu" autocomplete="username" required>
-  <label>पासवर्ड</label><input id="lp" type="password" autocomplete="current-password" required>
-  <button class="btn fill">लॉगिन</button><button type="button" class="btn" onclick="closeLogin()">बंद करें</button>
-</form></div>
-
-<div class="modal" id="viewM">
-  <div class="bar"><b id="vt"></b><span><a class="btn sm" id="vd" download>डाउनलोड</a><button class="btn sm" onclick="closeView()">बंद करें</button></span></div>
-  <iframe id="vf" title="PDF"></iframe>
-</div>
-<div id="toast"></div>
-
+<dialog id="adminDialog" aria-labelledby="adminTitle"><div class="modal-head"><h2 id="adminTitle">Teacher Login</h2><button class="close" type="button" data-close aria-label="Close">✕</button></div><div class="modal-body" id="adminBody"></div></dialog>
+<dialog id="viewerDialog" aria-labelledby="viewerTitle"><div class="modal-head"><h2 id="viewerTitle">PDF</h2><button class="close" type="button" data-close aria-label="Close">✕</button></div><div id="viewerBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:82px;transform:translateX(-50%);z-index:40;background:#17354f;color:#fff;padding:10px 16px;border-radius:12px;display:none;max-width:90vw"></div>
 <script>
-const $=id=>document.getElementById(id);
-const ls={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set:(k,v)=>localStorage.setItem(k,JSON.stringify(v))};
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2600)}
-async function hash(s){if(crypto.subtle){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('stambh:'+s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}return btoa('stambh:'+s)}
-
-/* ---------- Contacts ---------- */
-const CONTACTS=[
- {n:'दिनकर सर',p:'9210211249'},
- {n:'संपर्क 2',p:'8809458111'},
- {n:'संपर्क 3',p:'9693768226'}];
-$('contacts').innerHTML=CONTACTS.map(c=>`<div class="card" style="margin-bottom:10px"><b>${c.n}</b><br>+91 ${c.p.slice(0,5)} ${c.p.slice(5)}<br><a class="btn sm fill" href="tel:+91${c.p}">कॉल करें</a><a class="btn sm wa" target="_blank" rel="noopener" href="https://wa.me/91${c.p}">WhatsApp</a></div>`).join('');
-
-/* ---------- IndexedDB for PDFs ---------- */
-let db;
-const dbReady=new Promise(res=>{const r=indexedDB.open('stambh',1);r.onupgradeneeded=()=>r.result.createObjectStore('pdfs',{keyPath:'id'});r.onsuccess=()=>{db=r.result;res()};r.onerror=()=>res()});
-const tx=m=>db.transaction('pdfs',m).objectStore('pdfs');
-const allPdfs=()=>new Promise(r=>{if(!db)return r([]);const q=tx('readonly').getAll();q.onsuccess=()=>r(q.result.sort((a,b)=>b.id-a.id))});
-
-/* ---------- Quotes ---------- */
-const quotes=[
-["सफलता उन्हीं को मिलती है जो हार मानना नहीं सीखते।",""],
-["सपने वो नहीं जो नींद में आएँ, सपने वो हैं जो नींद उड़ा दें।","डॉ. ए.पी.जे. अब्दुल कलाम"],
-["कठिन रास्ते ही खूबसूरत मंज़िल तक ले जाते हैं।",""],
-["आज का छोटा-सा अभ्यास कल की बड़ी जीत बनता है।",""],
-["असफलता सिर्फ़ यह बताती है कि अगली बार और बेहतर तरीक़ा अपनाना है।",""],
-["उठो, जागो और तब तक मत रुको जब तक लक्ष्य प्राप्त न हो जाए।","स्वामी विवेकानंद"],
-["जो समय का सम्मान करता है, समय उसका सम्मान करता है।",""],
-["हर टॉपर कभी किसी चैप्टर पर अटका था। फ़र्क़ बस इतना है कि उसने रुकना नहीं चुना।",""],
-["Success is the sum of small efforts repeated day in and day out.","Robert Collier"],
-["Don't watch the clock; do what it does. Keep going.","Sam Levenson"],
-["The expert in anything was once a beginner.","Helen Hayes"],
-["Discipline is the bridge between goals and achievement.","Jim Rohn"]];
-let qi=Math.floor(Math.random()*quotes.length);
-const allQuotes=()=>quotes.concat(ls.get('quotes',[]));
-function nextQuote(){qi=(qi+1)%allQuotes().length;showQuote()}
-function showQuote(){const a=allQuotes(),q=a[qi%a.length];$('qt').innerHTML=esc(q[0])+(q[1]?`<small>– ${esc(q[1])}</small>`:'')}
-
-/* ---------- Study to-do ---------- */
-function renderTodo(){$('todoList').innerHTML=ls.get('todo',[]).map((t,i)=>`<label class="${t.d?'done':''}"><input type="checkbox" ${t.d?'checked':''} onchange="tick(${i})"><span>${esc(t.t)}</span></label>`).join('')||'<p style="color:var(--mu)">आज का पहला लक्ष्य लिखो।</p>'}
-function addTodo(){const v=$('todoIn').value.trim();if(!v)return;const a=ls.get('todo',[]);a.push({t:v,d:false});ls.set('todo',a);$('todoIn').value='';renderTodo()}
-function tick(i){const a=ls.get('todo',[]);a[i].d=!a[i].d;ls.set('todo',a);renderTodo()}
-function clearDone(){ls.set('todo',ls.get('todo',[]).filter(t=>!t.d));renderTodo()}
-
-/* ---------- Notices ---------- */
-function renderNotices(){
-  const n=ls.get('notices',[{id:1,t:'नया बैच शुरू',m:'कक्षा 7 से 12 (BSEB और CBSE) का नया बैच 09/03/2026 से शुरू हो चुका है। दाख़िले के लिए संपर्क करें।',d:Date.now()}]);
-  $('noticeList').innerHTML=n.map(x=>`<div class="notice"><b>${esc(x.t)}</b>${Date.now()-x.d<7*864e5?'<span class="new">नया</span>':''}<br><span style="color:var(--mu)">${esc(x.m)}</span><br><small style="color:var(--mu)">${new Date(x.d).toLocaleDateString('hi-IN')}</small></div>`).join('')||'<p>अभी कोई सूचना नहीं है।</p>';
-  $('noticeAdm').innerHTML=ls.get('notices',[]).map(x=>`<div class="row"><span>${esc(x.t)}</span><button class="btn sm" onclick="delNotice(${x.id})">हटाएँ</button></div>`).join('');
+/* Default site content lives here. Admin overrides are layered on top. */
+const siteData = {
+  address:"Block Colony Road, New Area, Goh, Bihar 824203, India",
+  mapLink:"https://maps.app.goo.gl/UY3ZFR7qcu8yGdxE6",
+  batchEnd:"",
+  fees:{hi:"फीस की जानकारी के लिए संपर्क करें",en:"Contact us for fee information"},
+  contacts:[
+    {name:"Dinkar Sir",phone:"+91 92102 11249"},
+    {name:"Sujeet Sir",phone:"+91 88094 58111"},
+    {name:{hi:"तीसरा संपर्क",en:"Third contact"},phone:"+91 96937 68226"}
+  ],
+  faculty:[
+    {name:"Sanjeev Sir",subject:"Mathematics"},
+    {name:"Raushan Sir",subject:"Biology / Physics"},
+    {name:"Amit Sir",subject:"Chemistry"},
+    {name:"Dinkar Sir",subject:"Director / Head"}
+  ],
+  materials:[],
+  notices:[
+    {title:{hi:"नया बैच शुरू",en:"New batch started"},message:{hi:"नया बैच 09/03/2026 से शुरू। समय और प्रवेश जानकारी के लिए संपर्क करें।",en:"New batch started on 09/03/2026. Contact us for timings and admission details."},date:"2026-03-09",pinned:true,expiry:""}
+  ],
+  motivation:[]
+};
+const translations = {
+  hi:{
+    skip:"मुख्य सामग्री पर जाएँ",navAbout:"हमारे बारे में",navClasses:"कक्षाएँ",navFaculty:"शिक्षक",navMaterials:"अध्ययन सामग्री",navMotivation:"प्रेरणा",navContact:"संपर्क",teacherLogin:"शिक्षक लॉगिन",
+    heroEyebrow:"2017 से शिक्षा और मार्गदर्शन",heroTitle:"रटें नहीं—<span>समझें, आगे बढ़ें।</span>",heroText:"कक्षा 7 से 12 तक BSEB और CBSE के विद्यार्थियों के लिए कॉन्सेप्ट पर आधारित पढ़ाई और निरंतर मार्गदर्शन।",factClasses:"कक्षा 7–12",factBatch:"नया बैच: 09/03/2026",callNow:"📞 अभी कॉल करें",whatsappUs:"WhatsApp पर पूछें",enquire:"प्रवेश की जानकारी",heroAddress:"Block Colony Road, New Area, Goh, Bihar 824203",estd:"Estd-2017",heroAsideTitle:"हर कॉन्सेप्ट की मजबूत नींव",heroAsideText:"पढ़ाई में नियमितता, सवाल पूछने की आज़ादी और बोर्ड परीक्षा के लिए सही तैयारी।",classesLabel:"कक्षाएँ",boardsLabel:"बोर्ड",newBatchLabel:"नया बैच शुरू",
+    aboutEyebrow:"हमारी सोच",aboutTitle:"मजबूत समझ से बेहतर भविष्य",aboutText:"2017 से STAMBH CLASSES विद्यार्थियों को बेहतर भविष्य के लिए तैयार कर रहा है। हमारा ध्यान रटने पर नहीं, बल्कि विषयों को गहराई से समझने और अपने ज्ञान का उपयोग करने पर है।",point1:"बुनियादी कॉन्सेप्ट से लेकर बोर्ड-स्तर के प्रश्नों तक",point2:"Bihar Board और CBSE के पाठ्यक्रम के अनुरूप मार्गदर्शन",point3:"सवाल, अभ्यास और नियमित पुनरावृत्ति को प्राथमिकता",directorLabel:"निदेशक",directorText:"विद्यार्थियों और अभिभावकों के लिए सीधे मार्गदर्शन और प्रवेश संबंधी जानकारी।",callDirector:"📞 Dinkar Sir को कॉल करें",trustEn:"There is no other branch under the name STAMBH CLASSES. Only the New Area, Goh centre is ours.",trustHi:"STAMBH CLASSES के नाम से कोई दूसरी शाखा नहीं है। केवल New Area, Goh centre हमारा है।",
+    studyEyebrow:"पढ़ाई की जानकारी",studyTitle:"कक्षाएँ, बैच और विषय",studyText:"समय और उपलब्ध सीटों की पुष्टि के लिए संस्थान से संपर्क करें।",classCardTitle:"कक्षा 7 से 12",classCardText:"स्कूल विषयों और बोर्ड परीक्षा की तैयारी के लिए मार्गदर्शन।",batchOne:"पहला बैच",batchTwo:"दूसरा बैच",confirmTime:"समय की पुष्टि के लिए कॉल करें।",batchTwoText:"समाप्ति का समय संस्थान से पूछें।",subjectsLabel:"विषय",feesLabel:"फीस",feeNote:"कक्षा और पाठ्यक्रम के अनुसार फीस की पुष्टि संस्थान से करें।",
+    facultyEyebrow:"हमारे शिक्षक",facultyTitle:"अनुभव, ध्यान और मार्गदर्शन",materialsEyebrow:"नोट्स और PDFs",materialsTitle:"अध्ययन सामग्री",materialsText:"कक्षा, विषय और सामग्री के प्रकार से खोजें। अभी सामग्री जोड़ने के लिए शिक्षक लॉगिन का उपयोग करें।",searchMaterials:"सामग्री खोजें",allClasses:"सभी कक्षाएँ",allSubjects:"सभी विषय",allTypes:"सभी प्रकार",
+    motivationEyebrow:"आज का प्रोत्साहन",motivationTitle:"छोटे कदम, बड़ी प्रगति",motivationText:"एक विचार चुनें, उसे आज की पढ़ाई में आज़माएँ।",quoteOfDay:"आज का विचार",nextQuote:"अगला विचार",shareQuote:"विचार साझा करें",tip1Title:"समझकर पढ़ें",tip1:"हर टॉपिक के बाद किताब बंद करके उसे अपने शब्दों में समझाएँ।",tip2Title:"समय बाँटें",tip2:"25 मिनट ध्यान से पढ़ें, फिर छोटा ब्रेक लें। कठिन विषय को ताज़ा समय में रखें।",tip3Title:"परीक्षा तनाव",tip3:"धीमी साँस लें, प्रश्न को हिस्सों में बाँटें और एक समय में एक कदम करें।",tip4Title:"परीक्षा में",tip4:"निर्देश ध्यान से पढ़ें, समय देखें, उत्तर जाँचें और अंतिम समय में नया तनाव न लें।",goalTitle:"आज का अध्ययन लक्ष्य",goalText:"काम पूरा होने पर टिक करें। आपकी प्रगति इसी डिवाइस पर सेव होगी।",
+    noticeEyebrow:"ताज़ा जानकारी",noticeTitle:"सूचना-पट",studentTools:"विद्यार्थी टूलकिट",toolsTitle:"पढ़ाई को थोड़ा आसान बनाएँ",countdownTitle:"परीक्षा तक",countdownText:"अपनी परीक्षा की तारीख चुनें।",calcTitle:"प्रतिशत कैलकुलेटर",calcText:"प्राप्त अंक और कुल अंक भरें।",calculate:"गणना करें",
+    communityEyebrow:"परिवार और सफलता",communityTitle:"विद्यार्थियों की प्रगति",communityText:"परिणाम, टॉपर्स, अनुभव और गतिविधियों की जानकारी संस्थान से सत्यापित करें।",resultsLabel:"परिणाम",resultsTitle:"मेहनत का सम्मान",resultsText:"नए परिणाम और उपलब्धियाँ जल्द यहाँ साझा की जाएँगी।",testimonialsLabel:"अनुभव",testimonialPlaceholder:"विद्यार्थी और अभिभावक अनुभव",placeholderText:"प्रकाशित करने से पहले नाम और अनुमति की पुष्टि करें।",galleryLabel:"गैलरी",galleryTitle:"कक्षा की झलक",galleryText:"वास्तविक कक्षा की तस्वीरें बाद में जोड़ी जा सकती हैं।",
+    faqTitle:"अक्सर पूछे जाने वाले सवाल",faqQ1:"कौन-कौन सी कक्षाओं के लिए पढ़ाई है?",faqA1:"कक्षा 7 से 12 तक, BSEB और CBSE विद्यार्थियों के लिए।",faqQ2:"बैच का समय क्या है?",faqA2:"पहला बैच 07:00 AM–11:00 AM है। दूसरा 10:00 AM से शुरू होता है; समाप्ति का समय पूछने के लिए कॉल करें।",faqQ3:"फीस की जानकारी कैसे मिलेगी?",faqA3:"कक्षा और पाठ्यक्रम के अनुसार फीस की जानकारी के लिए संपर्क करें।",faqQ4:"क्या दूसरी शाखा भी है?",faqA4:"नहीं। केवल New Area, Goh centre STAMBH CLASSES का है।",
+    contactEyebrow:"हमसे बात करें",contactTitle:"संपर्क और स्थान",phoneTitle:"फोन और WhatsApp",directions:"📍 रास्ता देखें",openMap:"Google Maps में खोलें",enquiryEyebrow:"बिना झिझक पूछें",enquiryTitle:"प्रवेश संबंधी पूछताछ",formNote:"भेजने पर WhatsApp खुलेगा और इस डिवाइस पर एक प्रति सेव होगी।",nameLabel:"नाम",namePlaceholder:"आपका नाम",phoneLabel:"फोन नंबर",phonePlaceholder:"10 अंकों का नंबर",classLabel:"कक्षा",selectClass:"कक्षा चुनें",messageLabel:"संदेश",messagePlaceholder:"आप क्या जानना चाहते हैं?",sendEnquiry:"WhatsApp से पूछताछ भेजें",footerLine:"समझ के साथ पढ़ें। आत्मविश्वास के साथ आगे बढ़ें।",quickLinks:"त्वरित लिंक",addressLabel:"पता",
+    new:"नया",pinned:"पिन किया हुआ",openPdf:"PDF पढ़ें",download:"डाउनलोड",noMaterials:"इस खोज के लिए कोई PDF नहीं मिली।",noNotices:"अभी कोई सूचना नहीं है।",viewCount:"दृश्य",unknown:"—",loginTitle:"शिक्षक लॉगिन",username:"यूज़रनेम",password:"पासवर्ड",showPassword:"पासवर्ड दिखाएँ",login:"लॉगिन",loginInfo:"पहली बार लॉगिन: admin / password",changeWarning:"कृपया अपना डिफ़ॉल्ट यूज़रनेम और पासवर्ड बदलें।",dashboard:"एडमिन डैशबोर्ड",logout:"लॉगआउट",addNotice:"सूचना जोड़ें",noticeTitleField:"शीर्षक",noticeMsg:"संदेश",hindiField:"हिंदी",englishField:"अंग्रेज़ी",pinNotice:"पिन करें",expiry:"समाप्ति तारीख (वैकल्पिक)",saveNotice:"सूचना सेव करें",addPdf:"PDF लिंक जोड़ें",pdfName:"PDF शीर्षक",pdfUrl:"PDF या Drive URL",pdfClass:"कक्षा",pdfSubject:"विषय",pdfType:"प्रकार",allowDownload:"डाउनलोड की अनुमति दें",savePdf:"PDF जोड़ें",uploadPdf:"डिवाइस से PDF अपलोड करें",uploadHint:"PDF ही, अधिकतम 15 MB; अपलोड इसी ब्राउज़र में सेव होता है।",adminNotices:"सूचनाएँ",adminMaterials:"अध्ययन सामग्री",adminEnquiries:"पूछताछ",adminSettings:"सेटिंग्स",noEnquiries:"अभी कोई पूछताछ सेव नहीं है।",markRead:"पढ़ लिया",delete:"हटाएँ",exportData:"सारा डेटा एक्सपोर्ट करें",importData:"JSON डेटा इम्पोर्ट करें",importHelp:"एक्सपोर्ट किए गए JSON को साइट के defaults में मिलाकर republish करें ताकि सभी visitors को बदलाव दिखें।",staticWarning:"यह front-end-only सुविधा लॉक है, वास्तविक सुरक्षा नहीं। वास्तविक सुरक्षा के लिए backend या Firebase उपयोग करें।",currentPassword:"वर्तमान पासवर्ड",newUsername:"नया यूज़रनेम",newPassword:"नया पासवर्ड (कम-से-कम 10 अक्षर)",confirmPassword:"पासवर्ड की पुष्टि",changeCredentials:"लॉगिन जानकारी बदलें",secondEnd:"दूसरे बैच का समाप्ति समय",feeSetting:"फीस जानकारी",appsScript:"Google Apps Script URL (वैकल्पिक)",saveSettings:"सेटिंग सेव करें",invalidLogin:"यूज़रनेम या पासवर्ड सही नहीं है। पाँच असफल प्रयासों के बाद अस्थायी लॉक लगेगा।",locked:"लॉगिन अस्थायी रूप से लॉक है। कुछ मिनट बाद प्रयास करें।",formInvalid:"कृपया सही नाम, फोन नंबर और कक्षा भरें।",saved:"सेव हो गया।",quoteShare:"STAMBH CLASSES से आज की प्रेरणा",daysLeft:"दिन बाकी",daysPast:"परीक्षा की तारीख बीत चुकी है।",enterMarks:"वैध अंक भरें।",percent:"आपका प्रतिशत",confirmDelete:"क्या आप इसे हटाना चाहते हैं?",views:"दृश्य",upload:"अपलोड"
+  },
+  en:{
+    skip:"Skip to main content",navAbout:"About",navClasses:"Classes",navFaculty:"Faculty",navMaterials:"Study material",navMotivation:"Motivation",navContact:"Contact",teacherLogin:"Teacher Login",
+    heroEyebrow:"Learning and guidance since 2017",heroTitle:"Don’t memorise—<span>understand and grow.</span>",heroText:"Concept-led learning and steady guidance for BSEB and CBSE students in classes 7 to 12.",factClasses:"Classes 7–12",factBatch:"New batch: 09/03/2026",callNow:"📞 Call now",whatsappUs:"Ask on WhatsApp",enquire:"Admission enquiry",heroAddress:"Block Colony Road, New Area, Goh, Bihar 824203",estd:"Estd-2017",heroAsideTitle:"A strong foundation in every concept",heroAsideText:"Regular study, space to ask questions, and focused board exam preparation.",classesLabel:"Classes",boardsLabel:"Boards",newBatchLabel:"New batch started",
+    aboutEyebrow:"Our approach",aboutTitle:"A clearer understanding. A better future.",aboutText:"Since 2017, STAMBH CLASSES has prepared students for a better future. We focus on understanding subjects deeply and applying knowledge—not rote learning.",point1:"From core concepts to board-level questions",point2:"Guidance aligned with Bihar Board and CBSE curricula",point3:"Questions, practice and regular revision come first",directorLabel:"Director",directorText:"Direct guidance for students and parents, including admission enquiries.",callDirector:"📞 Call Dinkar Sir",trustEn:"There is no other branch under the name STAMBH CLASSES. Only the New Area, Goh centre is ours.",trustHi:"STAMBH CLASSES के नाम से कोई दूसरी शाखा नहीं है। केवल New Area, Goh centre हमारा है।",
+    studyEyebrow:"Study information",studyTitle:"Classes, batches and subjects",studyText:"Contact the institute to confirm timings and seat availability.",classCardTitle:"Classes 7 to 12",classCardText:"Guidance for school subjects and board exam preparation.",batchOne:"First batch",batchTwo:"Second batch",confirmTime:"Call to confirm timings.",batchTwoText:"Please ask the institute about the end time.",subjectsLabel:"Subject",feesLabel:"Fees",feeNote:"Confirm fees with the institute for your class and course.",
+    facultyEyebrow:"Our teachers",facultyTitle:"Experience, attention and guidance",materialsEyebrow:"Notes and PDFs",materialsTitle:"Study material",materialsText:"Search by class, subject and material type. Use Teacher Login to add materials.",searchMaterials:"Search materials",allClasses:"All classes",allSubjects:"All subjects",allTypes:"All types",
+    motivationEyebrow:"A little encouragement",motivationTitle:"Small steps, steady progress",motivationText:"Choose one idea and try it in your study today.",quoteOfDay:"Today’s thought",nextQuote:"Next thought",shareQuote:"Share thought",tip1Title:"Learn to understand",tip1:"After a topic, close the book and explain it in your own words.",tip2Title:"Plan your time",tip2:"Study with focus for 25 minutes, then take a short break. Tackle a hard subject when you feel fresh.",tip3Title:"Exam stress",tip3:"Take a slow breath, break the question into parts, and take one step at a time.",tip4Title:"In the exam",tip4:"Read instructions carefully, watch the time, check your answers, and avoid last-minute panic.",goalTitle:"Today’s study goals",goalText:"Tick tasks as you finish. Progress is saved on this device.",
+    noticeEyebrow:"Latest updates",noticeTitle:"Notice board",studentTools:"Student toolkit",toolsTitle:"Make studying a little easier",countdownTitle:"Exam countdown",countdownText:"Choose your exam date.",calcTitle:"Percentage calculator",calcText:"Enter marks obtained and total marks.",calculate:"Calculate",
+    communityEyebrow:"Our learning community",communityTitle:"Student progress",communityText:"Please confirm results, toppers, testimonials and activities with the institute.",resultsLabel:"Results",resultsTitle:"Celebrating hard work",resultsText:"New results and achievements will be shared here when available.",testimonialsLabel:"Testimonials",testimonialPlaceholder:"Student and parent experiences",placeholderText:"Confirm names and permissions before publishing.",galleryLabel:"Gallery",galleryTitle:"A glimpse of class",galleryText:"Photos from real classes can be added later.",
+    faqTitle:"Frequently asked questions",faqQ1:"Which classes do you teach?",faqA1:"Classes 7 to 12 for BSEB and CBSE students.",faqQ2:"What are the batch timings?",faqA2:"The first batch is 07:00 AM–11:00 AM. The second starts at 10:00 AM; call to confirm its end time.",faqQ3:"How can I get fee information?",faqA3:"Contact us for fees based on class and course.",faqQ4:"Is there another branch?",faqA4:"No. Only the New Area, Goh centre belongs to STAMBH CLASSES.",
+    contactEyebrow:"Talk to us",contactTitle:"Contact and location",phoneTitle:"Phone and WhatsApp",directions:"📍 Get directions",openMap:"Open in Google Maps",enquiryEyebrow:"We’re happy to help",enquiryTitle:"Admission enquiry",formNote:"Submitting opens WhatsApp and saves a copy on this device.",nameLabel:"Name",namePlaceholder:"Your name",phoneLabel:"Phone number",phonePlaceholder:"10-digit number",classLabel:"Class",selectClass:"Choose a class",messageLabel:"Message",messagePlaceholder:"What would you like to know?",sendEnquiry:"Send enquiry on WhatsApp",footerLine:"Learn with understanding. Move forward with confidence.",quickLinks:"Quick links",addressLabel:"Address",
+    new:"NEW",pinned:"Pinned",openPdf:"Read PDF",download:"Download",noMaterials:"No PDFs match your search.",noNotices:"There are no notices right now.",viewCount:"Views",unknown:"—",loginTitle:"Teacher Login",username:"Username",password:"Password",showPassword:"Show password",login:"Log in",loginInfo:"First login: admin / password",changeWarning:"Please change your default username and password.",dashboard:"Admin dashboard",logout:"Log out",addNotice:"Add a notice",noticeTitleField:"Title",noticeMsg:"Message",hindiField:"Hindi",englishField:"English",pinNotice:"Pin notice",expiry:"Expiry date (optional)",saveNotice:"Save notice",addPdf:"Add PDF link",pdfName:"PDF title",pdfUrl:"PDF or Drive URL",pdfClass:"Class",pdfSubject:"Subject",pdfType:"Type",allowDownload:"Allow download",savePdf:"Add PDF",uploadPdf:"Upload a PDF from this device",uploadHint:"PDF only, maximum 15 MB; uploads are stored in this browser.",adminNotices:"Notices",adminMaterials:"Study material",adminEnquiries:"Enquiries",adminSettings:"Settings",noEnquiries:"No enquiries have been saved yet.",markRead:"Mark read",delete:"Delete",exportData:"Export all data",importData:"Import JSON data",importHelp:"Merge exported JSON into the site defaults and republish for all visitors to see the changes.",staticWarning:"This front-end-only login is a convenience lock, not real security. Use a backend or Firebase for real protection.",currentPassword:"Current password",newUsername:"New username",newPassword:"New password (at least 10 characters)",confirmPassword:"Confirm password",changeCredentials:"Change login details",secondEnd:"Second batch end time",feeSetting:"Fee information",appsScript:"Google Apps Script URL (optional)",saveSettings:"Save settings",invalidLogin:"Incorrect username or password. Five failed attempts trigger a temporary lock.",locked:"Login is temporarily locked. Try again in a few minutes.",formInvalid:"Please enter a valid name, phone number and class.",saved:"Saved.",quoteShare:"Today’s encouragement from STAMBH CLASSES",daysLeft:"days left",daysPast:"That exam date has passed.",enterMarks:"Enter valid marks.",percent:"Your percentage",confirmDelete:"Are you sure you want to delete this?",views:"views",upload:"Upload"
+  }
+};
+const quotePairs=[
+["आज की छोटी मेहनत, कल का बड़ा आत्मविश्वास।","Small effort today builds confidence for tomorrow."],
+["गलती सीखने का संकेत है—रुकने का कारण नहीं।","A mistake is a sign to learn, not a reason to stop."],
+["धीरे चलना ठीक है, बस सीखना जारी रखें।","It’s okay to go slowly; keep learning."],
+["हर सवाल आपको जवाब के करीब ले जाता है।","Every question takes you closer to an answer."],
+["एकाग्रता अभ्यास से मजबूत होती है।","Focus gets stronger with practice."],
+["तैयारी का सबसे अच्छा समय अभी है।","The best time to prepare is now."],
+["समझकर पढ़ा हुआ लंबे समय तक याद रहता है।","What you understand stays with you longer."],
+["अपनी तुलना कल के अपने आप से करें।","Compare yourself with who you were yesterday."],
+["बड़ा लक्ष्य छोटे रोज़ के कदमों से बनता है।","Big goals are built from small daily steps."],
+["आज का अभ्यास कल की आसानी है।","Practice today makes tomorrow easier."],
+["आपकी जिज्ञासा आपकी ताकत है।","Your curiosity is your strength."],
+["पुनरावृत्ति आत्मविश्वास की साथी है।","Revision is a partner in confidence."],
+["कठिन विषय को छोटे हिस्सों में बाँटें।","Break a difficult subject into smaller parts."],
+["ध्यान से सुना हुआ, साफ़ समझा हुआ।","Listen carefully; understand clearly."],
+["हर दिन थोड़ा बेहतर होना भी सफलता है।","Getting a little better each day is success."],
+["सवाल पूछना सीखने की शुरुआत है।","Asking a question is the beginning of learning."],
+["मेहनत का कोई छोटा दिन नहीं होता।","No day of effort is too small."],
+["लक्ष्य याद रखें, पर आज के काम पर ध्यान दें।","Remember the goal; focus on today’s work."],
+["आप जितना अभ्यास करेंगे, उतना सहज महसूस करेंगे।","The more you practise, the more confident you feel."],
+["शांत मन बेहतर सोचता है।","A calm mind thinks more clearly."],
+["एक पन्ना, एक कदम, एक दिन।","One page, one step, one day at a time."],
+["अनुशासन प्रेरणा को रोज़ का रूप देता है।","Discipline turns motivation into a daily habit."],
+["सही उत्तर तक पहुँचने के कई रास्ते होते हैं।","There can be many paths to the right answer."],
+["अपनी प्रगति को पहचानें और आगे बढ़ें।","Notice your progress and keep moving."],
+["थोड़ा विराम लें; फिर नई ऊर्जा से लौटें।","Take a short break, then return refreshed."],
+["समय की योजना तनाव को कम करती है।","Planning your time can reduce stress."],
+["पढ़ाई में निरंतरता, एक दिन की जल्दबाज़ी से बेहतर है।","Consistency beats last-minute cramming."],
+["हर अध्याय के बाद खुद से एक सवाल पूछें।","Ask yourself one question after every chapter."],
+["अपनी लिखावट से अपने विचार साफ़ करें।","Use writing to make your thinking clearer."],
+["जो समझ नहीं आया, उसे आज ही पूछें।","Ask today about what you did not understand."],
+["आत्मविश्वास तैयारी से आता है।","Confidence grows from preparation."],
+["लक्ष्य पर टिके रहें, तरीका बदल सकते हैं।","Stay with the goal; change your approach if needed."],
+["पढ़ाई और आराम—दोनों ज़रूरी हैं।","Both study and rest matter."],
+["कठिन शुरुआत के बाद अक्सर अच्छी समझ आती है।","A difficult start can lead to deep understanding."],
+["ध्यान भटके तो बिना नाराज़ हुए वापस लौटें।","When distracted, gently bring your attention back."],
+["हर अभ्यास आपको परीक्षा के लिए तैयार करता है।","Every practice session prepares you for the exam."],
+["आपकी मेहनत आपकी कहानी बदल सकती है।","Your effort can change your story."],
+["शब्दों के साथ विचार भी समझें।","Understand the ideas behind the words."],
+["पहले आसान प्रश्न करें, फिर चुनौती लें।","Start with an easy question, then take on a challenge."],
+["एक अच्छे दिन की शुरुआत एक छोटे लक्ष्य से होती है।","A good day can begin with one small goal."],
+["जिज्ञासा को रोज़ समय दें।","Make room for curiosity every day."],
+["धैर्य रखें—सीखना एक प्रक्रिया है।","Be patient; learning is a process."],
+["अपने नोट्स अपने शब्दों में बनाएँ।","Make notes in your own words."],
+["प्रगति सीधी रेखा नहीं होती—फिर भी आगे बढ़ें।","Progress isn’t always linear; keep going."],
+["आज जो सीखा, उसे किसी को समझाकर देखें।","Try explaining what you learned today."],
+["जब घबराहट हो, अगला छोटा कदम चुनें।","When overwhelmed, choose the next small step."],
+["परीक्षा आपका ज्ञान जाँचती है, आपकी कीमत नहीं।","An exam tests knowledge, not your worth."],
+["गलत उत्तर भी सही सीख दे सकता है।","A wrong answer can still teach you something right."],
+["अपने प्रयास पर गर्व करें और सीखते रहें।","Be proud of your effort and keep learning."],
+["बेहतर भविष्य की नींव आज रखी जाती है।","A better future is built on what you do today."]
+];
+const goalsHi=["आज का पाठ दोहराएँ","20 मिनट प्रश्न अभ्यास","कठिन सवाल पूछें"];
+const goalsEn=["Revise today’s lesson","Practise questions for 20 minutes","Ask about a difficult question"];
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const safeStore={get(k,d=null){try{let v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}},remove(k){try{localStorage.removeItem(k)}catch{}}};
+let lang=safeStore.get("stambh.lang","hi")==="en"?"en":"hi", overrides=safeStore.get("stambh.data",{}), db, currentQuote=0, loginTimer, toastTimer;
+const tr=k=>translations[lang][k]??translations.hi[k]??k;
+function merged(){return {...siteData,...overrides,contacts:overrides.contacts||siteData.contacts,materials:overrides.materials||siteData.materials,notices:overrides.notices||siteData.notices}}
+function text(v){return typeof v==="object"&&v? (v[lang]||v.hi||v.en||""):String(v??"")}
+function node(tag,txt,cls){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.style.display="block";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.style.display="none",3000)}
+function localPhone(p){return String(p).replace(/\D/g,"")}
+function waLink(phone,msg){return "https://wa.me/"+localPhone(phone)+"?text="+encodeURIComponent(msg)}
+function updateLanguage(){
+  document.documentElement.lang=lang;
+  $$("[data-i18n]").forEach(el=>{let key=el.dataset.i18n;if(translations[lang][key]!==undefined)el.innerHTML=translations[lang][key]});
+  $$("[data-i18n-placeholder]").forEach(el=>el.placeholder=tr(el.dataset.i18nPlaceholder));
+  $("#langBtn").textContent=lang==="hi"?"English":"हिन्दी";
+  $("#feeText").textContent=text(merged().fees);
+  $("#batchEnd").textContent=merged().batchEnd|| (lang==="hi"?"समय की पुष्टि करें":"Confirm time");
+  renderContacts();renderMaterials();renderNotices();renderQuote();renderGoals();
+  $$("[data-wa]").forEach(a=>{a.href=waLink("+919210211249",lang==="hi"?"नमस्ते STAMBH CLASSES, मुझे प्रवेश की जानकारी चाहिए।":"Hello STAMBH CLASSES, I’d like to know about admissions.");a.target="_blank";a.rel="noopener"});
 }
-function addNotice(){const t=$('nt').value.trim(),m=$('nm').value.trim();if(!t)return toast('शीर्षक लिखें');const n=ls.get('notices',[]);n.unshift({id:Date.now(),t,m,d:Date.now()});ls.set('notices',n);$('nt').value=$('nm').value='';renderNotices();toast('सूचना प्रकाशित हुई')}
-function delNotice(id){ls.set('notices',ls.get('notices',[]).filter(x=>x.id!==id));renderNotices()}
-function addQuote(){const q=$('qn').value.trim();if(!q)return toast('विचार लिखें');const a=ls.get('quotes',[]);a.push([q,$('qa').value.trim()]);ls.set('quotes',a);$('qn').value=$('qa').value='';toast('विचार जुड़ गया')}
-
-/* ---------- PDFs ---------- */
-async function renderPdfs(){
-  await dbReady;const all=await allPdfs();const q=$('q').value.toLowerCase(),f=$('fc').value;
-  const cl=[...new Set(all.map(p=>p.cls).filter(Boolean))];
-  if($('fc').options.length-1!==cl.length){$('fc').innerHTML='<option value="">सभी कक्षाएँ</option>'+cl.map(c=>`<option ${c===f?'selected':''}>${esc(c)}</option>`).join('')}
-  const list=all.filter(p=>(!f||p.cls===f)&&(p.title+p.subject).toLowerCase().includes(q));
-  $('pdfList').innerHTML=list.map(p=>`<div class="row"><span><b>${esc(p.title)}</b><br><small>कक्षा ${esc(p.cls||'-')}, ${esc(p.subject||'-')}, ${(p.blob.size/1048576).toFixed(1)} MB</small></span><span><button class="btn sm fill" onclick="viewPdf(${p.id})">पढ़ें</button>${p.allow?`<button class="btn sm" onclick="dlPdf(${p.id})">डाउनलोड</button>`:''}</span></div>`).join('')||'<p style="color:var(--mu)">अभी कोई PDF उपलब्ध नहीं है। शिक्षक जल्दी ही नोट्स जोड़ेंगे।</p>';
-  $('pdfAdm').innerHTML=all.map(p=>`<div class="row"><span>${esc(p.title)} ${p.allow?'(डाउनलोड चालू)':'(सिर्फ़ पढ़ना)'}</span><span><button class="btn sm" onclick="togglePdf(${p.id})">डाउनलोड बदलें</button><button class="btn sm" onclick="delPdf(${p.id})">हटाएँ</button></span></div>`).join('');
+function renderContacts(){const box=$("#contactsList");box.replaceChildren();merged().contacts.forEach(c=>{const row=node("div",undefined,"admin-row");const info=node("span",`${text(c.name)} · ${c.phone}`);const acts=node("span");const call=node("a","📞");call.href="tel:"+localPhone(c.phone);call.setAttribute("aria-label","Call "+text(c.name));call.className="btn call";const wa=node("a","WhatsApp");wa.href=waLink(c.phone,lang==="hi"?"नमस्ते, मुझे STAMBH CLASSES के बारे में जानकारी चाहिए।":"Hello, I’d like information about STAMBH CLASSES.");wa.target="_blank";wa.rel="noopener";wa.className="btn whatsapp";acts.append(call,wa);row.append(info,acts);box.append(row)})}
+function renderMaterials(){
+ const list=$("#materialsList");list.replaceChildren();let d=merged(),q=$("#matSearch").value.toLowerCase(),cl=$("#matClass").value,sub=$("#matSubject").value,type=$("#matType").value;
+ const items=d.materials.filter(m=>(!q||`${text(m.title)} ${m.subject||""} ${m.type||""}`.toLowerCase().includes(q))&&(!cl||String(m.class)===cl)&&(!sub||m.subject===sub)&&(!type||m.type===type));
+ if(!items.length){list.append(node("p",tr("noMaterials"),"empty"));return}
+ items.forEach(m=>{const card=node("article",undefined,"card material-card");card.append(node("span",`Class ${m.class||"—"} · ${m.subject||"—"}`,"badge"));card.append(node("h3",text(m.title)));card.append(node("p",`${m.type||"Notes"} · ${m.date||tr("unknown")} · ${m.size||tr("unknown")} · ${Number(m.views||0)} ${tr("viewCount")}`,"small"));const actions=node("div",undefined,"material-actions");const open=node("button",tr("openPdf"),"btn primary");open.type="button";open.addEventListener("click",()=>openPdf(m));actions.append(open);if(m.allowDownload){const dl=node("a",tr("download"),"btn outline");dl.href=m.url;dl.target="_blank";dl.rel="noopener";dl.download="";actions.append(dl)}card.append(actions);list.append(card)})
 }
-const getPdf=id=>new Promise(r=>{const q=tx('readonly').get(id);q.onsuccess=()=>r(q.result)});
-async function viewPdf(id){const p=await getPdf(id);const u=URL.createObjectURL(p.blob);$('vt').textContent=p.title;$('vf').src=u+(p.allow?'':'#toolbar=0&navpanes=0');const d=$('vd');d.style.display=p.allow?'':'none';d.href=u;d.download=p.title+'.pdf';$('viewM').classList.add('on')}
-async function dlPdf(id){const p=await getPdf(id);const a=document.createElement('a');a.href=URL.createObjectURL(p.blob);a.download=p.title+'.pdf';a.click()}
-function closeView(){$('viewM').classList.remove('on');$('vf').src='about:blank'}
-$('viewM').addEventListener('contextmenu',e=>{if($('vd').style.display==='none')e.preventDefault()});
-async function addPdf(){
-  const f=$('pf').files[0],t=$('pt').value.trim();
-  if(!t||!f)return toast('शीर्षक लिखें और PDF चुनें');
-  if(f.type!=='application/pdf')return toast('सिर्फ़ PDF फ़ाइल चुनें');
-  if(f.size>25*1048576)return toast('फ़ाइल 25 MB से छोटी होनी चाहिए');
-  await dbReady;
-  tx('readwrite').put({id:Date.now(),title:t,cls:$('pc').value.trim(),subject:$('ps').value.trim(),allow:$('pa').checked,blob:f});
-  setTimeout(renderPdfs,200);$('pt').value=$('pc').value=$('ps').value=$('pf').value='';toast('PDF अपलोड हो गई');
+function driveUrl(u){let m=u.match(/drive\.google\.com\/file\/d\/([^/]+)/);if(m)return "https://drive.google.com/file/d/"+m[1]+"/preview";let id=u.match(/[?&]id=([^&]+)/);if(u.includes("drive.google.com")&&id)return "https://drive.google.com/file/d/"+id[1]+"/preview";return u}
+function openPdf(m){try{const dlg=$("#viewerDialog"),body=$("#viewerBody");body.replaceChildren();$("#viewerTitle").textContent=text(m.title);const frame=document.createElement("iframe");frame.className="viewer-frame";frame.title=text(m.title);frame.src=driveUrl(m.url);if(!m.allowDownload){frame.addEventListener("contextmenu",e=>e.preventDefault());body.addEventListener("contextmenu",e=>e.preventDefault(),{once:true})}body.append(frame);dlg.showModal();m.views=(Number(m.views)||0)+1;saveData({materials:merged().materials.map(x=>x.id===m.id?m:x)});renderMaterials()}catch{toast(tr("noMaterials"))}}
+function renderNotices(){const box=$("#noticeList");box.replaceChildren();const today=new Date().toISOString().slice(0,10);const items=merged().notices.filter(n=>!n.expiry||n.expiry>=today).sort((a,b)=>Number(!!b.pinned)-Number(!!a.pinned)||(b.date||"").localeCompare(a.date||""));if(!items.length){box.append(node("p",tr("noNotices"),"empty"));return}items.forEach(n=>{const c=node("article",undefined,"notice-item");const line=node("div");if(n.pinned)line.append(node("span",tr("pinned"),"badge"));line.append(node("span",tr("new"),"badge new"));line.append(node("span",n.date||"","small"));c.append(line,node("h3",text(n.title)),node("p",text(n.message)));box.append(c)})}
+function renderQuote(){const q=quotePairs[currentQuote%quotePairs.length];$("#quoteText").textContent=q[lang==="hi"?0:1]}
+function renderGoals(){const box=$("#goals");if(!box)return;box.replaceChildren();const goals=lang==="hi"?goalsHi:goalsEn;const done=safeStore.get("stambh.goals",{}),key=new Date().toISOString().slice(0,10);goals.forEach((g,i)=>{const label=node("label",undefined,"small");label.style.display="block";const cb=document.createElement("input");cb.type="checkbox";cb.checked=!!(done[key]&&done[key][i]);cb.addEventListener("change",()=>{const v=safeStore.get("stambh.goals",{});v[key]=v[key]||{};v[key][i]=cb.checked;safeStore.set("stambh.goals",v);renderGoals()});label.append(cb,document.createTextNode(" "+g));box.append(label)});const total=goals.length,completed=Object.values(done[key]||{}).filter(Boolean).length;$("#streakText").textContent=`${completed}/${total} ${lang==="hi"?"लक्ष्य पूरे":"goals complete"}`}
+$$("[data-close]").forEach(b=>b.addEventListener("click",()=>b.closest("dialog").close()));
+$("#langBtn").addEventListener("click",()=>{lang=lang==="hi"?"en":"hi";safeStore.set("stambh.lang",lang);updateLanguage()});
+$("#menuBtn").addEventListener("click",()=>{const nav=$("#navlinks"),open=nav.classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",open)});
+$("#navlinks").addEventListener("click",e=>{if(e.target.closest("a"))$("#navlinks").classList.remove("open")});
+$("#year").textContent=new Date().getFullYear();
+["#matSearch","#matClass","#matSubject","#matType"].forEach(s=>$(s).addEventListener("input",renderMaterials));
+$("#nextQuote").addEventListener("click",()=>{currentQuote=(currentQuote+1)%quotePairs.length;renderQuote()});
+$("#shareQuote").addEventListener("click",async()=>{const q=$("#quoteText").textContent;try{if(navigator.share)await navigator.share({text:q+" — "+tr("quoteShare")});else await navigator.clipboard.writeText(q+" — "+tr("quoteShare"));toast(tr("saved"))}catch{}});
+$("#calcBtn").addEventListener("click",()=>{const a=Number($("#marksGot").value),b=Number($("#marksTotal").value);$("#calcResult").textContent=(!Number.isFinite(a)||!Number.isFinite(b)||b<=0||a<0||a>b)?tr("enterMarks"):`${tr("percent")}: ${(a/b*100).toFixed(2)}%`});
+$("#examDate").addEventListener("change",()=>{const v=$("#examDate").value;if(!v)return;const d=Math.ceil((new Date(v+"T00:00:00")-new Date(new Date().toDateString()))/86400000);$("#countdownResult").textContent=d<0?tr("daysPast"):`${d} ${tr("daysLeft")}`});
+
+function saveData(patch){overrides={...overrides,...patch};safeStore.set("stambh.data",overrides);updateLanguage()}
+$("#enquiryForm").addEventListener("submit",async e=>{
+ e.preventDefault();const f=new FormData(e.currentTarget),name=String(f.get("name")||"").trim(),phone=String(f.get("phone")||"").trim(),cl=String(f.get("class")||""),message=String(f.get("message")||"").trim();
+ if(name.length<2||name.length>70||!/^[+\d\s()-]{8,16}$/.test(phone)||!["7","8","9","10","11","12"].includes(cl)){ $("#formMessage").textContent=tr("formInvalid");return}
+ const item={id:Date.now(),name,phone,class:cl,message,date:new Date().toISOString(),read:false};
+ const enqs=safeStore.get("stambh.enquiries",[]);enqs.unshift(item);safeStore.set("stambh.enquiries",enqs);
+ $("#formMessage").textContent=tr("saved");
+ const body=lang==="hi"?`नमस्ते STAMBH CLASSES,\nनाम: ${name}\nफोन: ${phone}\nकक्षा: ${cl}\nसंदेश: ${message}`:`Hello STAMBH CLASSES,\nName: ${name}\nPhone: ${phone}\nClass: ${cl}\nMessage: ${message}`;
+ const endpoint=merged().appsScript;
+ if(endpoint){try{fetch(endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify(item)})}catch{}}
+ window.open(waLink("+919210211249",body),"_blank","noopener");e.currentTarget.reset()
+});
+
+function idbOpen(){return new Promise((resolve,reject)=>{if(!("indexedDB"in window)){reject();return}const r=indexedDB.open("stambh-pdfs",1);r.onupgradeneeded=()=>r.result.createObjectStore("pdfs");r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+async function pdfPut(id,file){const db=await idbOpen();return new Promise((res,rej)=>{const tx=db.transaction("pdfs","readwrite");tx.objectStore("pdfs").put(file,id);tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error)})}
+async function pdfGet(id){const db=await idbOpen();return new Promise((res,rej)=>{const r=db.transaction("pdfs").objectStore("pdfs").get(id);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+
+async function hashPassword(password,salt){const enc=new TextEncoder(),key=await crypto.subtle.importKey("raw",enc.encode(password),"PBKDF2",false,["deriveBits"]);const bits=await crypto.subtle.deriveBits({name:"PBKDF2",salt:enc.encode(salt),iterations:150000,hash:"SHA-256"},key,256);return [...new Uint8Array(bits)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+function randomSalt(){const a=new Uint8Array(16);crypto.getRandomValues(a);return [...a].map(x=>x.toString(16).padStart(2,"0")).join("")}
+async function authInit(){let a=safeStore.get("stambh.auth");if(!a){const salt=randomSalt();a={username:"admin",salt,hash:await hashPassword("password",salt),changed:false};safeStore.set("stambh.auth",a)}}
+function adminOpen(){const d=$("#adminDialog");d.showModal();renderLogin()}
+$$("[data-admin-open]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();adminOpen()}));
+function renderLogin(){
+ const b=$("#adminBody");b.replaceChildren();$("#adminTitle").textContent=tr("loginTitle");
+ const warning=node("p",tr("staticWarning"),"trust");b.append(warning);
+ const form=document.createElement("form");form.className="form-grid";form.innerHTML=`<label class="field">${tr("username")}<input name="user" autocomplete="username" required></label><label class="field">${tr("password")}<span style="display:flex;gap:8px"><input name="pass" type="password" autocomplete="current-password" required style="flex:1"><button type="button" class="btn outline" id="showPass">${tr("showPassword")}</button></span></label><button class="btn primary">${tr("login")}</button><p class="small">${tr("loginInfo")}</p><p class="form-message" role="status"></p>`;
+ b.append(form);$("#showPass").addEventListener("click",()=>{const p=form.elements.pass;p.type=p.type==="password"?"text":"password"});
+ form.addEventListener("submit",async e=>{e.preventDefault();const lock=safeStore.get("stambh.lock",{n:0,until:0});if(Date.now()<lock.until){form.querySelector(".form-message").textContent=tr("locked");return}
+ const a=safeStore.get("stambh.auth"),user=form.elements.user.value.trim(),pass=form.elements.pass.value;let ok=false;try{ok=user===a.username&&await hashPassword(pass,a.salt)===a.hash}catch{}
+ if(ok){safeStore.set("stambh.lock",{n:0,until:0});safeStore.set("stambh.logged",true);startAutoLogout();renderDashboard()}else{lock.n++;if(lock.n>=5){lock.n=0;lock.until=Date.now()+3*60*1000}safeStore.set("stambh.lock",lock);form.querySelector(".form-message").textContent=lock.until> Date.now()?tr("locked"):tr("invalidLogin")}
+ })
 }
-async function togglePdf(id){const p=await getPdf(id);p.allow=!p.allow;tx('readwrite').put(p);setTimeout(renderPdfs,150)}
-function delPdf(id){if(confirm('यह PDF हटानी है?')){tx('readwrite').delete(id);setTimeout(renderPdfs,150)}}
-
-/* ---------- Enquiries & settings ---------- */
-function sendEnq(e){e.preventDefault();const a=ls.get('enq',[]);a.unshift({n:$('en').value,p:$('ep').value,c:$('ec').value,m:$('em').value,d:new Date().toLocaleString('hi-IN')});ls.set('enq',a);e.target.reset();toast('धन्यवाद! हम जल्दी संपर्क करेंगे।');renderEnq()}
-function renderEnq(){$('enqAdm').innerHTML=ls.get('enq',[]).map(x=>`<div class="row"><span><b>${esc(x.n)}</b> (${esc(x.p)}) ${esc(x.c)}<br><small>${esc(x.m)} – ${esc(x.d)}</small></span></div>`).join('')||'<p style="color:var(--mu)">अभी कोई पूछताछ नहीं आई।</p>'}
-function exportEnq(){const r=['नाम,फ़ोन,कक्षा,संदेश,समय',...ls.get('enq',[]).map(x=>[x.n,x.p,x.c,x.m,x.d].map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(','))];const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+r.join('\n')],{type:'text/csv'}));a.download='enquiries.csv';a.click()}
-function applySettings(){const s=ls.get('settings',{});$('info').innerHTML=[s.a&&'पता: '+esc(s.a),s.t&&'समय: '+esc(s.t)].filter(Boolean).join('<br>')}
-function saveSettings(){ls.set('settings',{a:$('sa').value.trim(),t:$('st').value.trim()});applySettings();toast('सहेज लिया')}
-
-/* ---------- Auth ---------- */
-async function initAuth(){if(!ls.get('cred')){ls.set('cred',{u:'admin',h:await hash('password'),def:true})}if(sessionStorage.getItem('in'))showAdmin()}
-function openLogin(){$('loginM').classList.add('on');$('lu').focus()}
-function closeLogin(){$('loginM').classList.remove('on')}
-async function doLogin(e){e.preventDefault();const c=ls.get('cred');
-  const tries=ls.get('tries',{n:0,t:0});if(tries.n>=5&&Date.now()-tries.t<3e5)return toast('बहुत ज़्यादा कोशिशें। 5 मिनट बाद आज़माएँ।');
-  if($('lu').value===c.u&&await hash($('lp').value)===c.h){ls.set('tries',{n:0,t:0});sessionStorage.setItem('in','1');closeLogin();showAdmin();e.target.reset()}
-  else{ls.set('tries',{n:tries.n+1,t:Date.now()});toast('यूज़रनेम या पासवर्ड ग़लत है')}}
-function showAdmin(){$('admin').style.display='block';$('warn').textContent=ls.get('cred').def?'सावधान: अभी डिफ़ॉल्ट पासवर्ड चालू है। नीचे से तुरंत बदलें।':'आप लॉगिन हैं।';
-  const s=ls.get('settings',{});$('sa').value=s.a||'';$('st').value=s.t||'';renderEnq();renderPdfs();renderNotices();$('admin').scrollIntoView()}
-function logout(){sessionStorage.removeItem('in');$('admin').style.display='none';scrollTo(0,0)}
-async function changeCreds(){const c=ls.get('cred'),np=$('np').value,nu=$('cu').value.trim()||c.u;
-  if(await hash($('cp').value)!==c.h)return toast('वर्तमान पासवर्ड ग़लत है');
-  if(np.length<6)return toast('नया पासवर्ड कम से कम 6 अक्षर का रखें');
-  ls.set('cred',{u:nu,h:await hash(np)});$('cu').value=$('cp').value=$('np').value='';$('warn').textContent='आप लॉगिन हैं।';toast('यूज़रनेम और पासवर्ड बदल गया')}
-
-/* ---------- Init ---------- */
-showQuote();renderNotices();renderTodo();applySettings();renderPdfs();initAuth();
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLogin();closeView()}});
+function addField(parent,label,type="text",name="",value="",placeholder=""){const wrap=node("label",undefined,"field");wrap.append(node("span",label));const input=document.createElement(type==="textarea"?"textarea":"input");if(type!=="textarea")input.type=type;input.name=name;input.value=value||"";input.placeholder=placeholder;wrap.append(input);parent.append(wrap);return input}
+function renderDashboard(){
+ const b=$("#adminBody");b.replaceChildren();$("#adminTitle").textContent=tr("dashboard");
+ if(!safeStore.get("stambh.auth").changed){const w=node("p",tr("changeWarning"),"trust");b.append(w)}
+ const top=node("div",undefined,"admin-row");top.append(node("strong",tr("dashboard")));const logout=node("button",tr("logout"),"btn outline");logout.addEventListener("click",()=>{safeStore.remove("stambh.logged");clearTimeout(loginTimer);renderLogin()});top.append(logout);b.append(top);
+ const stats=node("p",`${merged().materials.length} PDFs · ${merged().notices.length} notices · ${safeStore.get("stambh.enquiries",[]).length} enquiries`,"small");b.append(stats);
+ const noticeBlock=node("section",undefined,"admin-block");noticeBlock.append(node("h3",tr("addNotice")));
+ const nf=document.createElement("form");nf.className="admin-grid";
+ addField(nf,tr("hindiField")+" — "+tr("noticeTitleField"),"text","titleHi");
+ addField(nf,tr("englishField")+" — "+tr("noticeTitleField"),"text","titleEn");
+ addField(nf,tr("hindiField")+" — "+tr("noticeMsg"),"textarea","msgHi");
+ addField(nf,tr("englishField")+" — "+tr("noticeMsg"),"textarea","msgEn");
+ addField(nf,tr("expiry"),"date","expiry");
+ const pinLabel=node("label",undefined,"field"),pin=document.createElement("input");pin.type="checkbox";pin.name="pin";pinLabel.append(pin,document.createTextNode(" "+tr("pinNotice")));nf.append(pinLabel);
+ const ns=node("button",tr("saveNotice"),"btn primary");ns.type="submit";nf.append(ns);noticeBlock.append(nf);
+ nf.addEventListener("submit",e=>{e.preventDefault();const f=new FormData(nf),items=merged().notices;items.unshift({id:Date.now(),title:{hi:f.get("titleHi"),en:f.get("titleEn")},message:{hi:f.get("msgHi"),en:f.get("msgEn")},date:new Date().toISOString().slice(0,10),expiry:f.get("expiry"),pinned:pin.checked});saveData({notices:items});toast(tr("saved"));renderDashboard()});b.append(noticeBlock);
+ const pdfBlock=node("section",undefined,"admin-block");pdfBlock.append(node("h3",tr("addPdf")));
+ const pf=document.createElement("form");pf.className="admin-grid";
+ addField(pf,tr("pdfName")+" — Hindi","text","titleHi");addField(pf,tr("pdfName")+" — English","text","titleEn");addField(pf,tr("pdfUrl"),"url","url");addField(pf,tr("pdfClass"),"number","class");
+ const subject=node("label",undefined,"field");subject.append(node("span",tr("pdfSubject")));const si=document.createElement("input");si.name="subject";subject.append(si);pf.append(subject);
+ const typ=node("label",undefined,"field");typ.append(node("span",tr("pdfType")));const ti=document.createElement("select");ti.name="type";["Notes","Previous Year Papers","Worksheets","Syllabus"].forEach(x=>{const o=node("option",x);o.value=x;ti.append(o)});typ.append(ti);pf.append(typ);
+ const al=node("label",undefined,"field"),ac=document.createElement("input");ac.type="checkbox";ac.name="allow";ac.checked=true;al.append(ac,document.createTextNode(" "+tr("allowDownload")));pf.append(al);
+ const ps=node("button",tr("savePdf"),"btn primary");ps.type="submit";pf.append(ps);
+ pf.addEventListener("submit",e=>{e.preventDefault();const f=new FormData(pf),url=String(f.get("url")||"");if(!/^https?:\/\//i.test(url)){toast("Enter a valid http(s) URL");return}const items=merged().materials;items.unshift({id:String(Date.now()),title:{hi:f.get("titleHi"),en:f.get("titleEn")},url:driveUrl(url),class:f.get("class"),subject:f.get("subject"),type:f.get("type"),allowDownload:ac.checked,date:new Date().toISOString().slice(0,10),size:"URL",views:0});saveData({materials:items});toast(tr("saved"));renderDashboard()});
+ const upload=node("div",undefined,"admin-block");upload.append(node("h3",tr("uploadPdf")),node("p",tr("uploadHint"),"small"));const uf=document.createElement("form");uf.className="admin-grid";addField(uf,tr("pdfName")+" — Hindi","text","titleHi");addField(uf,tr("pdfName")+" — English","text","titleEn");addField(uf,tr("pdfClass"),"number","class");addField(uf,tr("pdfSubject"),"text","subject");const file=document.createElement("input");file.type="file";file.accept="application/pdf,.pdf";uf.append(file);const uallow=document.createElement("input");uallow.type="checkbox";uallow.checked=true;const ul=node("label",undefined,"field");ul.append(uallow,document.createTextNode(" "+tr("allowDownload")));uf.append(ul);const ub=node("button",tr("upload"),"btn primary");ub.type="submit";uf.append(ub);uf.addEventListener("submit",async e=>{e.preventDefault();const f=new FormData(uf),fileObj=file.files[0];if(!fileObj||fileObj.type!=="application/pdf"||fileObj.size>15*1024*1024){toast(tr("uploadHint"));return}const id=String(Date.now());try{await pdfPut(id,fileObj);const items=merged().materials;items.unshift({id,title:{hi:f.get("titleHi"),en:f.get("titleEn")},url:"idb:"+id,class:f.get("class"),subject:f.get("subject"),type:"Notes",allowDownload:uallow.checked,date:new Date().toISOString().slice(0,10),size:(fileObj.size/1024/1024).toFixed(1)+" MB",views:0});saveData({materials:items});toast(tr("saved"));renderDashboard()}catch{toast("Browser storage unavailable")}});upload.append(uf);
+ pdfBlock.append(pf,upload);b.append(pdfBlock);
+ const lists=node("div",undefined,"admin-grid");
+ const notices=node("section",undefined,"admin-block");notices.append(node("h3",tr("adminNotices")));const nl=node("div",undefined,"admin-list");merged().notices.forEach(n=>{const row=node("div",undefined,"admin-row");row.append(node("span",text(n.title)));const del=node("button",tr("delete"),"btn outline danger");del.addEventListener("click",()=>{if(confirm(tr("confirmDelete"))){saveData({notices:merged().notices.filter(x=>x!==n)});renderDashboard()}});row.append(del);nl.append(row)});notices.append(nl);lists.append(notices);
+ const mats=node("section",undefined,"admin-block");mats.append(node("h3",tr("adminMaterials")));const ml=node("div",undefined,"admin-list");merged().materials.forEach(m=>{const row=node("div",undefined,"admin-row");row.append(node("span",text(m.title)));const del=node("button",tr("delete"),"btn outline danger");del.addEventListener("click",()=>{if(confirm(tr("confirmDelete"))){saveData({materials:merged().materials.filter(x=>x!==m)});renderDashboard()}});row.append(del);ml.append(row)});mats.append(ml);lists.append(mats);b.append(lists);
+ const enq=node("section",undefined,"admin-block");enq.append(node("h3",tr("adminEnquiries")));const enqs=safeStore.get("stambh.enquiries",[]);if(!enqs.length)enq.append(node("p",tr("noEnquiries"),"small"));enqs.forEach(q=>{const row=node("div",undefined,"admin-row");row.append(node("span",`${q.name} · ${q.phone} · Class ${q.class} · ${q.message}`));const mark=node("button",q.read?"✓":tr("markRead"),"btn outline");mark.addEventListener("click",()=>{const list=safeStore.get("stambh.enquiries",[]).map(x=>x.id===q.id?{...x,read:true}:x);safeStore.set("stambh.enquiries",list);renderDashboard()});const del=node("button",tr("delete"),"btn outline danger");del.addEventListener("click",()=>{safeStore.set("stambh.enquiries",safeStore.get("stambh.enquiries",[]).filter(x=>x.id!==q.id));renderDashboard()});row.append(mark,del);enq.append(row)});const csv=node("button","Export enquiries CSV","btn outline");csv.addEventListener("click",()=>{const rows=[["name","phone","class","message","date"],...safeStore.get("stambh.enquiries",[]).map(x=>[x.name,x.phone,x.class,x.message,x.date])];downloadFile("enquiries.csv",rows.map(r=>r.map(x=>`"${String(x).replaceAll('"','""')}"`).join(",")).join("\n"),"text/csv")});enq.append(csv);b.append(enq);
+ const settings=node("section",undefined,"admin-block");settings.append(node("h3",tr("adminSettings")));const sf=document.createElement("form");sf.className="admin-grid";addField(sf,tr("secondEnd"),"text","batchEnd",merged().batchEnd);addField(sf,tr("feeSetting")+" — Hindi","text","feeHi",merged().fees?.hi);addField(sf,tr("feeSetting")+" — English","text","feeEn",merged().fees?.en);addField(sf,tr("appsScript"),"url","appsScript",merged().appsScript);const ss=node("button",tr("saveSettings"),"btn primary");ss.type="submit";sf.append(ss);sf.addEventListener("submit",e=>{e.preventDefault();const f=new FormData(sf);saveData({batchEnd:f.get("batchEnd"),fees:{hi:f.get("feeHi"),en:f.get("feeEn")},appsScript:f.get("appsScript")});toast(tr("saved"))});settings.append(sf);
+ const cf=document.createElement("form");cf.className="admin-grid";cf.append(node("h3",tr("changeCredentials")));addField(cf,tr("currentPassword"),"password","current");addField(cf,tr("newUsername"),"text","newuser");addField(cf,tr("newPassword"),"password","newpass");addField(cf,tr("confirmPassword"),"password","confirm");const cb=node("button",tr("changeCredentials"),"btn primary");cb.type="submit";cf.append(cb);cf.addEventListener("submit",async e=>{e.preventDefault();const f=new FormData(cf),a=safeStore.get("stambh.auth");if(await hashPassword(f.get("current"),a.salt)!==a.hash){toast(tr("invalidLogin"));return}if(String(f.get("newpass")).length<10||f.get("newpass")!==f.get("confirm")||String(f.get("newuser")).trim().length<3){toast(tr("newPassword"));return}const salt=randomSalt();a.username=String(f.get("newuser")).trim();a.salt=salt;a.hash=await hashPassword(String(f.get("newpass")),salt);a.changed=true;safeStore.set("stambh.auth",a);toast(tr("saved"));renderDashboard()});settings.append(cf);
+ const exportBtn=node("button",tr("exportData"),"btn outline");exportBtn.addEventListener("click",()=>downloadFile("stambh-data.json",JSON.stringify(overrides,null,2),"application/json"));const importInput=document.createElement("input");importInput.type="file";importInput.accept="application/json,.json";importInput.setAttribute("aria-label",tr("importData"));importInput.addEventListener("change",async()=>{try{const obj=JSON.parse(await importInput.files[0].text());if(!obj||typeof obj!=="object"||Array.isArray(obj))throw Error();saveData(obj);toast(tr("saved"));renderDashboard()}catch{toast("Invalid JSON")}});settings.append(exportBtn,node("p",tr("importHelp"),"small"),importInput);b.append(settings);
+ clearTimeout(loginTimer);startAutoLogout()
+}
+function startAutoLogout(){clearTimeout(loginTimer);loginTimer=setTimeout(()=>{safeStore.remove("stambh.logged");if($("#adminDialog").open)renderLogin();toast("Session expired")},15*60*1000)}
+["click","keydown","mousemove","touchstart"].forEach(ev=>document.addEventListener(ev,()=>{if(safeStore.get("stambh.logged"))startAutoLogout()},{passive:true}));
+function downloadFile(name,content,type){const a=document.createElement("a"),url=URL.createObjectURL(new Blob([content],{type}));a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+async function openPdf(m){try{const dlg=$("#viewerDialog"),body=$("#viewerBody");body.replaceChildren();$("#viewerTitle").textContent=text(m.title);let src=driveUrl(m.url);if(src.startsWith("idb:")){const file=await pdfGet(src.slice(4));if(!file)throw Error();src=URL.createObjectURL(file)}const frame=document.createElement("iframe");frame.className="viewer-frame";frame.title=text(m.title);frame.src=src;if(!m.allowDownload){frame.addEventListener("contextmenu",e=>e.preventDefault());body.addEventListener("contextmenu",e=>e.preventDefault(),{once:true})}body.append(frame);dlg.showModal();m.views=(Number(m.views)||0)+1;saveData({materials:merged().materials.map(x=>x.id===m.id?m:x)});renderMaterials()}catch{toast(tr("noMaterials"))}}
+(async()=>{await authInit();updateLanguage();if(safeStore.get("stambh.logged")){startAutoLogout()} })();
 </script>
 </body>
 </html>
